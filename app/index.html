@@ -311,14 +311,15 @@
       <input type="hidden" id="p-slova-prijevod">
       <input type="hidden" id="p-last-synced">
 
-      <!-- Vrsta projekta: prevoditeljska (s financijama) ili urednička -->
-      <div class="form-group" id="grupa-vrsta-projekta">
-        <label class="setting-label" id="label-vrsta-projekta">Project type:</label>
-        <div class="unos-tabs" role="radiogroup" aria-labelledby="label-vrsta-projekta">
-          <button type="button" class="btn-tab active" id="vrsta-prevoditelj" data-vrsta="translator" role="radio" aria-checked="true">Translator</button>
-          <button type="button" class="btn-tab" id="vrsta-urednik" data-vrsta="editor" role="radio" aria-checked="false">Editor</button>
-        </div>
-        <small id="vrsta-projekta-opis"></small>
+      <!-- Urednički projekti po defaultu vide skraćeni obrazac; ovaj gumb
+           otkriva puni prevoditeljski skup postavki. -->
+      <div class="form-group review-all-settings sakriveno" id="grupa-pregleda-svih-postavki">
+        <button type="button" id="btn-pregled-svih-postavki" class="btn-secondary" aria-expanded="false">
+          Review all project settings
+        </button>
+        <small id="pregled-svih-postavki-opis" class="text-muted">
+          Show translator fields and the translation document.
+        </small>
       </div>
 
       <!-- Data Sources: ePub/PDF & translation document -->
@@ -329,7 +330,7 @@
           <div id="p-epub-file-name" class="selected-file-name">No file selected</div>
         </div>
 
-        <div class="form-group">
+        <div class="form-group" id="grupa-izvora-prijevoda">
           <div class="unos-tabs" role="tablist" aria-label="Translation source">
             <button type="button" class="btn-tab active" id="tab-gdoc" role="tab" aria-selected="true">Translation Google Doc</button>
             <button type="button" class="btn-tab" id="tab-document-file" role="tab" aria-selected="false">Document file (docx/rtf/odt/txt)</button>
@@ -443,6 +444,31 @@
             <option value="da">Yes (All calendar days)</option>
           </select>
         </div>
+      </div>
+
+      <!-- Revision & proofreading: posljednji radni dani prije konačnog roka -->
+      <div class="form-group" id="grupa-revizije">
+        <div class="grid-2 revision-plan-grid">
+          <div>
+            <label for="p-revizija">Revision &amp; proofreading at the end (working days)</label>
+            <div class="revision-input-row">
+              <input type="number" id="p-revizija" min="0" step="1" inputmode="numeric" value="0">
+              <div class="revision-presets" role="group" aria-label="Revision day presets">
+                <button type="button" class="revision-preset" data-days="0">0</button>
+                <button type="button" class="revision-preset" data-days="3">3</button>
+                <button type="button" class="revision-preset" data-days="5">5</button>
+                <button type="button" class="revision-preset" data-days="7">7</button>
+                <button type="button" class="revision-preset" data-days="10">10</button>
+              </div>
+            </div>
+            <small class="text-muted">Reserved inside the deadline, after translation.</small>
+          </div>
+          <div>
+            <label for="p-revizija-dnevno">Revision pace (pages/day, optional)</label>
+            <input type="number" id="p-revizija-dnevno" min="0.1" step="0.1" inputmode="decimal" placeholder="auto">
+          </div>
+        </div>
+        <div id="p-revizija-pregled" class="revision-preview" aria-live="polite"></div>
       </div>
 
       <div class="form-actions">

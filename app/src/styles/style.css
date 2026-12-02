@@ -951,6 +951,22 @@ form .form-group {
   margin-bottom: 14px;
 }
 
+/* Prekidač kojim urednički projekt otkriva puni prevoditeljski obrazac. */
+.review-all-settings {
+  padding: 10px 12px;
+  border: 1px dashed var(--border-color);
+  border-radius: 8px;
+  background: var(--card-bg);
+}
+
+.review-all-settings .btn-secondary {
+  margin-bottom: 4px;
+}
+
+.review-all-settings small {
+  display: block;
+}
+
 label {
   display: block;
   font-size: 0.85rem;
@@ -3681,6 +3697,7 @@ button.glossary-quality-badge:focus-visible {
   height: 10px;
   overflow: hidden;
   margin-bottom: 10px;
+  position: relative;
 }
 
 .project-progress-fill {
@@ -3688,6 +3705,234 @@ button.glossary-quality-badge:focus-visible {
   width: var(--progress, 0%);
   height: 100%;
   transition: width 0.3s ease;
+}
+
+/* Revizija: jedinstvena traka podijeljena na prijevod i reviziju. Širina
+   segmenta je planirano trajanje faze, a ispuna stvarni napredak. */
+.project-progress-track--split {
+  display: flex;
+  position: relative;
+}
+
+.project-progress-phase {
+  position: relative;
+  flex: 0 0 var(--span, 100%);
+  height: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.project-progress-phase--translation {
+  background: #e6f2f2;
+}
+
+.project-progress-phase--revision {
+  background: #fff1dc;
+  border-left: 1px dashed #d97706;
+}
+
+.project-progress-phase-fill {
+  height: 100%;
+  width: var(--progress, 0%);
+  transition: width 0.3s ease;
+}
+
+.project-progress-phase--translation .project-progress-phase-fill {
+  background: #008080;
+}
+
+.project-progress-phase--revision .project-progress-phase-fill {
+  background: #d97706;
+}
+
+.project-progress-plan-marker {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--plan, 0%);
+  width: 2px;
+  background: #7a4a00;
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.project-progress-today {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--position, 0%);
+  width: 2px;
+  background: #333;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.project-progress-legend {
+  margin: -4px 0 10px;
+  font-size: 0.78em;
+  color: #666;
+}
+
+.project-revision {
+  margin: 4px 0 10px;
+  padding-top: 8px;
+  border-top: 1px solid #e6f2f2;
+  font-size: 0.88em;
+}
+
+.project-revision-header {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.project-revision-label {
+  display: block;
+  margin: 4px 0;
+  font-size: 0.8em;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--heading-color, #444);
+}
+
+.project-revision-slider {
+  width: 100%;
+  accent-color: #d97706;
+  cursor: pointer;
+}
+
+.project-revision-readout {
+  display: block;
+  margin-top: 2px;
+  font-variant-numeric: tabular-nums;
+}
+
+.project-revision-plan {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+  color: #666;
+}
+
+.project-revision-status {
+  font-weight: 700;
+}
+
+.project-revision-status[data-state="behind"] {
+  color: #c62828;
+}
+
+.project-revision-status[data-state="ontrack"],
+.project-revision-status[data-state="ahead"],
+.project-revision-status[data-state="done"] {
+  color: #2e7d32;
+}
+
+.project-revision-warning {
+  margin: 6px 0;
+  padding: 8px 10px;
+  border-left: 3px solid #d97706;
+  background: #fff8e8;
+  font-size: 0.95em;
+}
+
+.project-revision-warning .btn-secondary {
+  margin-left: 8px;
+}
+
+/* Planiranje revizije u formi projekta */
+.revision-plan-grid {
+  align-items: start;
+}
+
+.revision-input-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.revision-input-row input {
+  max-width: 110px;
+}
+
+.revision-presets {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.revision-preset {
+  padding: 4px 9px;
+  border: 1px solid var(--border-color, #ccc);
+  border-radius: 14px;
+  background: var(--bg-color, #fff);
+  color: var(--text-color, #222);
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.revision-preset.active {
+  background: #008080;
+  border-color: #008080;
+  color: #fff;
+}
+
+.revision-preview {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-left: 3px solid #008080;
+  border-radius: 4px;
+  background: #f9fbfb;
+  font-size: 0.85em;
+}
+
+.revision-preview-line {
+  margin-bottom: 4px;
+}
+
+.revision-preview-line:last-child {
+  margin-bottom: 0;
+}
+
+.revision-preview-error {
+  color: #c62828;
+  font-weight: 600;
+}
+
+.revision-warning {
+  margin-top: 6px;
+  padding: 8px 10px;
+  border-left: 3px solid #d97706;
+  background: #fff8e8;
+}
+
+.revision-replan-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.revision-replan-btn {
+  padding: 4px 8px;
+  font-size: 0.78rem;
+}
+
+.revision-replan-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.revision-highlight {
+  animation: revision-pulse 1.2s ease 2;
+}
+
+@keyframes revision-pulse {
+  0%, 100% { box-shadow: none; }
+  50% { box-shadow: 0 0 0 3px rgba(0, 128, 128, 0.25); }
 }
 
 .project-complete-hint {
@@ -4396,6 +4641,71 @@ button.glossary-quality-badge:focus-visible {
 
 :root[data-theme="dark"] .project-progress-fill {
   background: var(--accent-color);
+}
+
+:root[data-theme="dark"] .project-progress-phase--translation {
+  background: var(--accent-soft);
+}
+
+:root[data-theme="dark"] .project-progress-phase--revision {
+  background: var(--warning-soft);
+  border-left-color: var(--icon-accent);
+}
+
+:root[data-theme="dark"] .project-progress-phase--translation .project-progress-phase-fill {
+  background: var(--accent-color);
+}
+
+:root[data-theme="dark"] .project-progress-phase--revision .project-progress-phase-fill {
+  background: var(--icon-accent);
+}
+
+:root[data-theme="dark"] .project-progress-plan-marker {
+  background: var(--icon-accent);
+}
+
+:root[data-theme="dark"] .project-progress-today {
+  background: var(--text-color);
+}
+
+:root[data-theme="dark"] .project-progress-legend,
+:root[data-theme="dark"] .project-revision-plan {
+  color: var(--text-secondary);
+}
+
+:root[data-theme="dark"] .project-revision {
+  border-top-color: var(--border-color);
+}
+
+:root[data-theme="dark"] .project-revision-warning {
+  background: var(--warning-soft);
+  border-left-color: var(--icon-accent);
+}
+
+:root[data-theme="dark"] .revision-preview {
+  background: var(--surface-inset);
+  border-left-color: var(--accent-color);
+}
+
+:root[data-theme="dark"] .revision-warning {
+  background: var(--warning-soft);
+  border-left-color: var(--icon-accent);
+}
+
+:root[data-theme="dark"] .revision-preset {
+  background: var(--surface-inset);
+  border-color: var(--border-color);
+  color: var(--text-color);
+}
+
+:root[data-theme="dark"] .revision-preset.active {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+  color: #fff;
+}
+
+:root[data-theme="dark"] .revision-preview-error {
+  color: var(--danger-text);
 }
 
 :root[data-theme="dark"] .project-earnings {

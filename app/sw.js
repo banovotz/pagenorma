@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pagenorma-v45';
+const CACHE_NAME = 'pagenorma-v49';
 const  ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -25,6 +25,7 @@ const  ASSETS_TO_CACHE = [
  './src/features/projects/projects.ui.js',
  './src/features/projects/projects.js',
  './src/features/projects/projectProgress.js',
+ './src/features/projects/projectTimeline.js',
  './src/features/projects/share.js',
  './src/features/projects/share.api.js',
  './src/features/projects/share.ui.js',
