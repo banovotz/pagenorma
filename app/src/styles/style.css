@@ -6122,13 +6122,14 @@ button.glossary-quality-badge:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  width: min(640px, 100%);
+  width: min(760px, 100%);
   max-height: min(86vh, 760px);
   overflow: auto;
   padding: 18px;
   border-radius: 10px;
   background: var(--card-bg);
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  box-sizing: border-box;
 }
 
 .notes-modal-header {
@@ -6180,6 +6181,7 @@ button.glossary-quality-badge:focus-visible {
   color: var(--text-color);
   font: inherit;
   resize: vertical;
+  box-sizing: border-box;
 }
 
 .notes-modal-ai {
