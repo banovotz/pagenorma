@@ -14,6 +14,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   View your translation side-by-side with the original text for easier comparison, with built in searchable glossary, concordance and AI commentary.
 
 url: https://pagenorma.eu # the base hostname & protocol for your site, e.g. http://example.com
+default_og_image: /assets/images/hero-mobile.webp # used when a page has no hero_image, thumbnail, image or og_image
 
 timezone: Europe/Zagreb
 

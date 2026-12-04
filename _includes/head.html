@@ -1,31 +1,52 @@
 <head>
+  {%- assign seo_title = page.title | default: site.title | default: "pagenorma" -%}
+  {%- assign seo_description = page.description | default: site.description -%}
+  {%- assign seo_image = page.hero_image | default: page.thumbnail | default: page.image | default: page.og_image | default: site.default_og_image -%}
+  {%- assign seo_image_alt = page.hero_image_alt | default: page.image_alt | default: seo_title -%}
+  {%- assign seo_section = page.categories.first | default: page.category -%}
+  {%- assign seo_is_article = false -%}
+  {%- if page.collection == "posts" or page.layout == "post" or page.layout == "support-article" -%}
+    {%- assign seo_is_article = true -%}
+  {%- endif -%}
+  {%- if seo_image -%}
+    {%- if seo_image contains "://" -%}
+      {%- assign seo_image_url = seo_image -%}
+    {%- else -%}
+      {%- assign seo_image_url = seo_image | absolute_url -%}
+    {%- endif -%}
+  {%- endif -%}
+
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title | default: "pagenorma" }}</title>
+
   <!-- Meta Tags -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="{{ page.description | default: site.description }}">
+  <meta name="description" content="{{ seo_description | escape }}">
+  <meta name="title" content="{{ seo_title | escape }}">
   <meta http-equiv="Cross-Origin-Opener-Policy" content="same-origin-allow-popups">
-  <meta name="title" content="{% if page.title %}{{ page.title }} | {% endif %}{{ site.title | default: "pagenorma" }}">
-  <meta name="description" content="{{ page.description | default: site.description }}">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="charset" content="UTF-8">
   <meta name="robots" content="index, follow">
-  
+
   <!-- Open Graph / Facebook / LinkedIn -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://pagenorma.eu">
-  <meta property="og:title" content="{% if page.title %}{{ page.title }} | {% endif %}{{ site.title | default: "pagenorma" }}">
-  <meta property="og:description" content="{{ page.description | default: site.description }}">
-  <meta property="og:image" content="./app/public/icons/icon-512.png">
+  <meta property="og:type" content="{% if seo_is_article %}article{% else %}website{% endif %}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ seo_title | escape }}">
+  <meta property="og:description" content="{{ seo_description | escape }}">
+  {% if seo_image_url %}<meta property="og:image" content="{{ seo_image_url }}">{% endif %}
+  {% if seo_image_url %}<meta property="og:image:alt" content="{{ seo_image_alt | escape }}">{% endif %}
   <meta property="og:locale" content="en_US">
-  <meta property="og:site_name" content="pagenorma">
+  <meta property="og:site_name" content="{{ site.title | default: 'pagenorma' }}">
+  {% if seo_is_article and page.date %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">{% endif %}
+  {% if seo_is_article and page.last_modified_at %}<meta property="article:modified_time" content="{{ page.last_modified_at | date_to_xmlschema }}">{% endif %}
+  {% if seo_is_article and seo_section %}<meta property="article:section" content="{{ seo_section | escape }}">{% endif %}
+  {% for tag in page.tags %}<meta property="article:tag" content="{{ tag | escape }}">{% endfor %}
 
   <!-- Twitter Cards -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://pagenorma.eu">
-  <meta name="twitter:title" content="{% if page.title %}{{ page.title }} | {% endif %}{{ site.title | default: "pagenorma" }}">
-  <meta name="twitter:description" content="{{ page.description | default: site.description }}">
-  <meta name="twitter:image" content="./app/public/icons/icon-512.png">
+  <meta name="twitter:card" content="{% if seo_image_url %}summary_large_image{% else %}summary{% endif %}">
+  <meta name="twitter:url" content="{{ page.url | absolute_url }}">
+  <meta name="twitter:title" content="{{ seo_title | escape }}">
+  <meta name="twitter:description" content="{{ seo_description | escape }}">
+  {% if seo_image_url %}<meta name="twitter:image" content="{{ seo_image_url }}">{% endif %}
+  {% if seo_image_url %}<meta name="twitter:image:alt" content="{{ seo_image_alt | escape }}">{% endif %}
 
 
   <!-- Google tag (gtag.js) -->

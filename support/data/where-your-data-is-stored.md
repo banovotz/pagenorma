@@ -18,6 +18,7 @@ pagenorma does not keep your projects on a server. Most of your work lives in yo
 
 - **Projects** — their settings, the text read from your source and translation, and the cover image.
 - **Saved analyses and glossaries.**
+- **Translator's notes** from [My Notes]({% link support/analysis/my-notes.md %}).
 - **Deduction settings** from Settings.
 - **Your Hugging Face token**, if you connected one.
 

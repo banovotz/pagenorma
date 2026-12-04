@@ -9,7 +9,7 @@ nav_order: 3
 tags: [interlinear, side by side, commentary, search]
 applies_to: [pagenorma S, pagenorma QS]
 last_modified_at: '2026-10-20'
-related: [/support/analysis/how-ai-commentary-works/, /support/terminology/project-glossary/, /support/analysis/manage-saved-analyses/]
+related: [/support/analysis/how-ai-commentary-works/, /support/analysis/my-notes/, /support/terminology/project-glossary/, /support/analysis/manage-saved-analyses/]
 ---
 
 Open **Translation Analyses**, find your project and click **Open Analysis**. The workspace has three columns, aligned paragraph by paragraph:

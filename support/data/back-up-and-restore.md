@@ -24,7 +24,7 @@ Keep it somewhere safe, such as a cloud drive.
 
 ## What is in it
 
-Your projects (including the source and translation text), their entries, and your saved analyses.
+Your projects (including the source and translation text), their entries, your saved analyses, and your translator's notes from [My Notes]({% link support/analysis/my-notes.md %}).
 
 ## What is not in it
 
