@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc">
+  <title id="title">Translator's notes in pagenorma</title>
+  <desc id="desc">Source text, translation and translator's notes shown side by side, one paragraph per row.</desc>
+
+  <defs>
+    <linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F5F0" />
+      <stop offset="100%" stop-color="#EFEAE2" />
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="18%" r="70%">
+      <stop offset="0%" stop-color="#E6F2F2" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#E6F2F2" stop-opacity="0" />
+    </radialGradient>
+    <filter id="windowShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#2C302E" flood-opacity="0.14" />
+    </filter>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#005959" flood-opacity="0.10" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#paper)" />
+  <rect width="1200" height="675" fill="url(#glow)" />
+
+  <g opacity="0.55" stroke="#008080" stroke-width="1.5" fill="none">
+    <circle cx="1012" cy="92" r="54" stroke-dasharray="7 8" />
+    <circle cx="1138" cy="590" r="86" stroke-dasharray="9 10" />
+    <path d="M 60 548 C 190 508, 262 590, 392 556" stroke-dasharray="4 8" />
+  </g>
+
+  <g filter="url(#windowShadow)">
+    <rect x="70" y="54" width="1060" height="567" rx="18" fill="#FFFFFF" stroke="#E0DCD7" />
+    <path d="M 70 72 A 18 18 0 0 1 88 54 H 1112 A 18 18 0 0 1 1130 72 V 102 H 70 Z" fill="#FAF8F5" />
+    <line x1="70" y1="102" x2="1130" y2="102" stroke="#E0DCD7" />
+    <circle cx="98" cy="78" r="5" fill="#E0DCD7" />
+    <circle cx="116" cy="78" r="5" fill="#E0DCD7" />
+    <circle cx="134" cy="78" r="5" fill="#E0DCD7" />
+
+    <text x="594" y="84" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5A625E">Translation Analysis &amp; QA</text>
+
+    <text x="110" y="140" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.1" fill="#008080">SOURCE</text>
+    <text x="446" y="140" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.1" fill="#008080">TRANSLATION</text>
+    <text x="782" y="140" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.1" fill="#008080">NOTES</text>
+    <text x="1064" y="140" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#8A918D">Visible to you only</text>
+
+    <line x1="432" y1="158" x2="432" y2="592" stroke="#EFEAE3" />
+    <line x1="768" y1="158" x2="768" y2="592" stroke="#EFEAE3" />
+
+    <!-- Paragraph 1 -->
+    <text x="110" y="186" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#A7A29A">#1</text>
+    <rect x="110" y="198" width="286" height="8" rx="4" fill="#D8D2C9" />
+    <rect x="110" y="216" width="264" height="8" rx="4" fill="#D8D2C9" />
+    <rect x="110" y="234" width="278" height="8" rx="4" fill="#D8D2C9" />
+    <rect x="110" y="252" width="176" height="8" rx="4" fill="#D8D2C9" />
+
+    <text x="446" y="186" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#A7A29A">#1</text>
+    <rect x="446" y="198" width="282" height="8" rx="4" fill="#CFC8BE" />
+    <rect x="446" y="216" width="270" height="8" rx="4" fill="#CFC8BE" />
+    <rect x="446" y="234" width="286" height="8" rx="4" fill="#CFC8BE" />
+    <rect x="446" y="252" width="204" height="8" rx="4" fill="#CFC8BE" />
+
+    <g filter="url(#cardShadow)">
+      <rect x="782" y="176" width="306" height="114" rx="10" fill="#F4FAF9" stroke="#CFE6E3" />
+      <rect x="782" y="176" width="5" height="114" rx="2.5" fill="#008080" />
+    </g>
+    <text x="804" y="200" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#008080">NOTE</text>
+    <rect x="804" y="212" width="248" height="7" rx="3.5" fill="#8FB8B4" />
+    <rect x="804" y="228" width="264" height="7" rx="3.5" fill="#8FB8B4" />
+    <rect x="804" y="244" width="198" height="7" rx="3.5" fill="#8FB8B4" />
+    <rect x="804" y="266" width="138" height="14" rx="7" fill="#E1F0EE" />
+    <text x="814" y="276" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="#007370">dictionary.com</text>
+
+    <!-- Paragraph 2 -->
+    <text x="110" y="326" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#A7A29A">#2</text>
+    <rect x="110" y="338" width="272" height="8" rx="4" fill="#D8D2C9" />
+    <rect x="110" y="356" width="288" height="8" rx="4" fill="#D8D2C9" />
+    <rect x="110" y="374" width="228" height="8" rx="4" fill="#D8D2C9" />
+
+    <text x="446" y="326" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#A7A29A">#2</text>
+    <rect x="446" y="338" width="290" height="8" rx="4" fill="#CFC8BE" />
+    <rect x="446" y="356" width="262" height="8" rx="4" fill="#CFC8BE" />
+    <rect x="446" y="374" width="238" height="8" rx="4" fill="#CFC8BE" />
+
+    <rect x="782" y="316" width="306" height="80" rx="10" fill="#FBFAF8" stroke="#E8E3DC" stroke-dasharray="4 5" />
+    <text x="935" y="362" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#A7A29A">No note yet</text>
+
+    <!-- Paragraph 3 -->
+    <text x="110" y="446" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#A7A29A">#3</text>
+    <rect x="110" y="458" width="284" height="8" rx="4" fill="#D8D2C9" />
+    <rect x="110" y="476" width="256" height="8" rx="4" fill="#D8D2C9" />
+    <rect x="110" y="494" width="276" height="8" rx="4" fill="#D8D2C9" />
+    <rect x="110" y="512" width="190" height="8" rx="4" fill="#D8D2C9" />
+
+    <text x="446" y="446" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#A7A29A">#3</text>
+    <rect x="446" y="458" width="276" height="8" rx="4" fill="#CFC8BE" />
+    <rect x="446" y="476" width="288" height="8" rx="4" fill="#CFC8BE" />
+    <rect x="446" y="494" width="244" height="8" rx="4" fill="#CFC8BE" />
+    <rect x="446" y="512" width="210" height="8" rx="4" fill="#CFC8BE" />
+
+    <g filter="url(#cardShadow)">
+      <rect x="782" y="438" width="306" height="108" rx="10" fill="#F4FAF9" stroke="#CFE6E3" />
+      <rect x="782" y="438" width="5" height="108" rx="2.5" fill="#008080" />
+    </g>
+    <rect x="804" y="454" width="52" height="15" rx="7.5" fill="#E1F0EE" />
+    <text x="812" y="465" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="0.4" fill="#007370">AI NOTE</text>
+    <rect x="804" y="482" width="252" height="7" rx="3.5" fill="#8FB8B4" />
+    <rect x="804" y="498" width="228" height="7" rx="3.5" fill="#8FB8B4" />
+    <rect x="804" y="514" width="166" height="7" rx="3.5" fill="#8FB8B4" />
+
+    <line x1="110" y1="574" x2="1090" y2="574" stroke="#EFEAE3" />
+    <text x="110" y="596" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#8A918D">20 paragraphs · page 1 of 7</text>
+    <text x="1090" y="596" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#008080">Search source, translation, notes…</text>
+  </g>
+</svg>
