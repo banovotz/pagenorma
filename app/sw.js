@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pagenorma-v49';
+const CACHE_NAME = 'pagenorma-v53';
 const  ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -19,6 +19,12 @@ const  ASSETS_TO_CACHE = [
  './src/features/work-mode/workModeWizard.js',
  './src/features/interlinear/interlinear.ui.js',
  './src/features/interlinear/interlinear.js',
+ './src/features/analytics/analysisWorkspace.js',
+ './src/features/notes/notes.js',
+ './src/features/notes/notes.ui.js',
+ './src/features/notes/notesModel.js',
+ './src/features/notes/linkPreview.js',
+ './src/features/notes/linkPreviewModel.js',
  './src/features/export/analysisExport.js',
  './src/features/export/analysisExport.ui.js',
  './src/features/export/docxExport.js',
@@ -57,12 +63,11 @@ const  ASSETS_TO_CACHE = [
 
 ];
 
-// Instalacija Service Workera i spremanje datoteka u cache
+// Instalacija Service Workera i spremanje datoteka u cache.
+// Novi SW ostaje u "waiting" stanju dok mu klijent ne pošalje SKIP_WAITING.
+// To omogućuje korisniku da odabere trenutak osvježavanja i izbjegne miješanje
+// stare i nove verzije aplikacije u već otvorenim karticama.
 self.addEventListener('install', (event) => {
-  // Ne čekaj da se stare kartice zatvore - odmah pređi u "waiting to activate"
-  // i potakni odmah preuzimanje kontrole (vidi 'activate' niže).
-  self.skipWaiting();
-
   event.waitUntil(
     // KLJUČNO: koristiti ISTI CACHE_NAME koji se provjerava i briše u 'activate',
     // inače se nova verzija sprema u drugi cache, a 'activate' briše sve OSIM
@@ -105,6 +110,12 @@ self.addEventListener('activate', (e) => {
       // vidi stari JS iako je nova verzija tehnički aktivna.
       .then(() => self.clients.claim())
   );
+});
+
+self.addEventListener('message', (event) => {
+  if (event.data?.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
 });
 
 // Dohvaćanje resursa: Prvo traži u Cacheu, ako nema - ide na Mrežu.

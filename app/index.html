@@ -894,8 +894,17 @@
 <div id="interlinear-page" class="page-content">
   <div class="interlinear-workspace">
     <h2>Translation Analysis & QA</h2>
+    <p id="interlinear-project-title" class="notes-project-title"></p>
+    <nav id="interlinear-view-tabs" class="workspace-view-tabs" role="tablist" aria-label="Analysis views" hidden></nav>
     <div id="interlinear-archive-notice" class="interlinear-partial-notice" hidden></div>
     <div id="interlinear-partial-notice" class="interlinear-partial-notice" hidden></div>
+    <div id="interlinear-empty-state" class="notes-notice interlinear-empty-state" hidden>
+      <div>
+        <strong id="interlinear-empty-title">No AI commentary yet.</strong>
+        <p id="interlinear-empty-text" class="interlinear-empty-text">Run an analysis to compare rhythm, tone and translation choices paragraph by paragraph.</p>
+      </div>
+      <button type="button" id="interlinear-run-analysis" class="btn-sync-small">Analyze Text</button>
+    </div>
     <div class="interlinear-toolbar">
       <div class="interlinear-search-wrap">
         <label for="interlinear-search">Search source, translation or comments</label>
@@ -962,7 +971,97 @@
     <nav id="interlinear-pagination" class="interlinear-pagination" aria-label="Interlinear text pages"></nav>
   </div>
 </div>
+
+<div id="notes-page" class="page-content">
+  <div class="interlinear-workspace notes-workspace">
+    <h2>Translation Analysis & QA</h2>
+    <p id="notes-project-title" class="notes-project-title"></p>
+    <nav id="notes-view-tabs" class="workspace-view-tabs" role="tablist" aria-label="Analysis views" hidden></nav>
+
+    <div id="notes-no-analysis-notice" class="interlinear-partial-notice notes-notice" hidden>
+      <span>No AI analysis yet. Notes follow the raw source and translation paragraphs, so alignment may be approximate.</span>
+      <button type="button" id="notes-run-analysis" class="btn-sync-small">Analyze Text</button>
+    </div>
+
+    <div id="notes-empty-notice" class="interlinear-partial-notice notes-notice" hidden>
+      This project has no source or translation text yet. Add text in Edit, or run Analyze Text once it has text.
+    </div>
+
+    <div class="interlinear-toolbar">
+      <div class="interlinear-search-wrap">
+        <label for="notes-search">Search source, translation, notes or AI commentary</label>
+        <input id="notes-search" type="search" placeholder="Search source, translation, notes or AI commentary..." autocomplete="off">
+        <div id="notes-suggestions" class="interlinear-suggestions" hidden></div>
+      </div>
+      <div class="interlinear-toolbar-controls">
+        <span id="notes-results-count" class="interlinear-results-count"></span>
+        <label class="interlinear-frontmatter-toggle" for="notes-hide-frontmatter">
+          <input id="notes-hide-frontmatter" type="checkbox" checked>
+          <span>Hide untranslated front matter</span>
+        </label>
+        <button type="button" id="notes-frontmatter-hint" class="interlinear-frontmatter-hint" hidden></button>
+      </div>
+    </div>
+
+    <div class="interlinear-grid">
+      <div class="interlinear-column source-column">
+        <h3>Source</h3>
+        <div id="notes-col-izvor"></div>
+      </div>
+
+      <div class="interlinear-column translation-column">
+        <h3>Translation</h3>
+        <div id="notes-col-prijevod"></div>
+      </div>
+
+      <div class="interlinear-column commentary-column">
+        <div class="interlinear-column-header">
+          <h3>Notes</h3>
+          <div class="interlinear-column-actions">
+            <span class="notes-heading-hint">Visible to you only</span>
+          </div>
+        </div>
+        <div id="notes-col-biljeske"></div>
+      </div>
+    </div>
+
+    <nav id="notes-pagination" class="interlinear-pagination" aria-label="Note pages"></nav>
+  </div>
+</div>
  </section>
+
+<!-- MODAL ZA UREĐIVANJE BILJEŠKE -->
+<div id="notes-modal" class="notes-modal" hidden aria-hidden="true">
+  <div class="notes-modal-backdrop" data-notes-close></div>
+  <div class="notes-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="notes-modal-title">
+    <div class="notes-modal-header">
+      <div>
+        <h3 id="notes-modal-title">Note</h3>
+        <p id="notes-modal-context" class="notes-modal-context"></p>
+      </div>
+      <button type="button" id="notes-modal-close" class="notes-modal-close" aria-label="Close" data-notes-close>×</button>
+    </div>
+
+    <div id="notes-modal-ai" class="notes-modal-ai" hidden>
+      <div id="notes-modal-ai-label" class="notes-modal-ai-label"></div>
+      <div id="notes-modal-ai-text" class="notes-modal-ai-text"></div>
+    </div>
+
+    <label id="notes-modal-text-label" class="notes-modal-label" for="notes-modal-text">Your note</label>
+    <textarea id="notes-modal-text" class="notes-modal-text" rows="8" placeholder="Write a note… Paste a link to add a preview."></textarea>
+    <div id="notes-modal-previews" class="notes-modal-previews" hidden></div>
+
+    <div id="notes-modal-status" class="notes-modal-status" role="status" aria-live="polite"></div>
+
+    <div class="notes-modal-actions">
+      <button type="button" id="notes-modal-delete" class="btn-danger">Delete note</button>
+      <span class="notes-modal-spacer"></span>
+      <button type="button" id="notes-modal-copy-ai" class="btn-secondary" hidden>Copy into my note</button>
+      <button type="button" id="notes-modal-cancel" class="btn-secondary" data-notes-close>Cancel</button>
+      <button type="button" id="notes-modal-save" class="btn-primary">Save note</button>
+    </div>
+  </div>
+</div>
 
 <!-- MODAL ZA WEBLLM PREUZIMANJE I ANALIZU -->
 <div id="llm-status-modal" class="sakriveno">
