@@ -55,7 +55,7 @@ description: pagenorma is a browser-based workspace for literary translation man
     <div class="hero-grid">
       <div class="hero-copy">
         <span class="hero-eyebrow">Built for literary translators</span>
-        <h1 class="hero-title">Know where you stand on every translation — <span class="hero-title-highlight">pace, pay, and prose.</span></h1>
+        <h1 class="hero-title">Literary Translation Management and QA. Know where you are on <span class="hero-title-highlight">pace, pay, and prose.</span></h1>
         <p class="hero-description">
           A browser-based literary translation management: daily pace targets, real net earnings,
           and side-by-side QA that never rewrites your text.
@@ -78,7 +78,7 @@ description: pagenorma is a browser-based workspace for literary translation man
   </div>
 </section>
 
-<script src="{{ '/assets/js/demo-launcher.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/demo-launcher.js' | relative_url }}"></script>
 <script>
   // Inject after the first frame so the browser's initial layout has no
   // parallax.js stack — Chrome otherwise reports it as a forced reflow. The
@@ -88,7 +88,7 @@ description: pagenorma is a browser-based workspace for literary translation man
     if (injected) return;
     injected = true;
     var s = document.createElement('script');
-    s.src = '{{ '/assets/js/parallax.js' | relative_url }}';
+    s.src = "{{ '/assets/js/parallax.js' | relative_url }}";
     document.head.appendChild(s);
   }
   requestAnimationFrame(injectParallax);
