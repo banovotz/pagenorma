@@ -97,7 +97,6 @@ description: pagenorma is a browser-based workspace for literary translation man
   </div>
 </section>
 
-<script src="{{ '/assets/js/demo-launcher.js' | relative_url }}"></script>
 <script>
   // Inject after the first frame so the browser's initial layout has no
   // parallax.js stack — Chrome otherwise reports it as a forced reflow. The
@@ -208,9 +207,14 @@ description: pagenorma is a browser-based workspace for literary translation man
               {% endif %}
               <h3 class="feature-row-title">{{ feat.title }}</h3>
               <p class="feature-row-description">{{ feat.description }}</p>
+              {% if feat.url %}
+                <a class="feature-link" href="{{ feat.url | relative_url }}">Learn more <span aria-hidden="true">→</span></a>
+              {% endif %}
             </div>
             <div class="feature-row-visual">
-              <img src="{{ feat.image | relative_url }}" alt="{{ feat.title }} screenshot" loading="lazy">
+              <a class="feature-row-visual-link" href="{{ feat.url | relative_url }}" aria-label="Learn more about {{ feat.title }}">
+                <img src="{{ feat.image | relative_url }}" alt="{{ feat.title }} screenshot" loading="lazy">
+              </a>
             </div>
           </div>
         {% endif %}
@@ -229,9 +233,14 @@ description: pagenorma is a browser-based workspace for literary translation man
 
               <h3 class="feature-title">{{ feat.title }}</h3>
               <p class="feature-description">{{ feat.description }}</p>
+              {% if feat.url %}
+                <a class="feature-link" href="{{ feat.url | relative_url }}">Learn more <span aria-hidden="true">→</span></a>
+              {% endif %}
 
               <div class="feature-mockup-wrapper">
-                <img src="{{ feat.image | relative_url }}" alt="{{ feat.title }} screenshot" class="feature-mockup-img" loading="lazy">
+                <a class="feature-mockup-link" href="{{ feat.url | relative_url }}" aria-label="Learn more about {{ feat.title }}">
+                  <img src="{{ feat.image | relative_url }}" alt="{{ feat.title }} screenshot" class="feature-mockup-img" loading="lazy">
+                </a>
               </div>
             </div>
           </div>
