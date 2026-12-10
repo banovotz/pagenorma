@@ -1,0 +1,66 @@
+# pagenorma
+
+> pagenorma is a browser-based workspace for literary translation management and QA. It helps literary translators track pace, deadlines, and earnings, and review translations side-by-side with glossary, concordance, and AI commentary. Projects are local-first (stored in the browser on the user's device).
+
+Key facts:
+- Website: https://pagenorma.eu
+- App: https://pagenorma.eu/app/
+- Primary audience: literary and long-form translators working with manuscripts.
+- Core promise: know where you are on pace, pay, and prose.
+- Local-first data: projects, source/translation text, glossary data, and concordance indexes are stored in the browser (IndexedDB/local storage), not on a pagenorma manuscript-content server.
+- AI features are optional and user-initiated. When used, only the text needed for the selected feature/pages is sent to the AI provider (Hugging Face on pagenorma S; Gemini through pagenorma's server on pagenorma QS). AI comments appear in a separate column and do not rewrite the translation.
+- Standard page: 1 standard page = 1,800 characters including spaces (used for progress, earnings, and AI usage).
+- Plans: pagenorma S is free with a monthly allowance (5 analysis pages, 5 glossary pages, 100 thesaurus searches). pagenorma QS has no monthly limits. Buying extra tokens is not available yet.
+- Account: not required for projects, dashboard, pacing, earnings tracking, or backups. A verified account is required for AI analysis, glossary, and thesaurus.
+
+## Main pages
+
+- [Home](https://pagenorma.eu/): Overview of pagenorma, how it works, feature highlights, comparison, founder story, and FAQ.
+- [About](https://pagenorma.eu/about/): Why pagenorma was built, what makes it different (dynamic pacing, earnings insights, QA/consistency), and local-first/privacy stance.
+- [Features](https://pagenorma.eu/features/): Index of all product features.
+- [FAQ](https://pagenorma.eu/faq/): Answers about plans, accounts, projects/progress, AI analysis, allowance/tokens/vouchers, and data/privacy.
+- [Support](https://pagenorma.eu/support/): Help articles organized by category.
+- [Blog](https://pagenorma.eu/blog/): Product updates and workflow notes.
+- [Contact](https://pagenorma.eu/contact/): Contact form for questions, feedback, or support.
+- [Privacy Policy](https://pagenorma.eu/privacy/): How pagenorma handles local data, Google sign-in/Docs import, AI processing, quota tracking, and user rights.
+- [Terms of Service](https://pagenorma.eu/tos/): Terms covering accounts, subscriptions, user data, acceptable use, AI disclaimers, and liability.
+
+## Features
+
+- [Smart Pacing & Deadlines](https://pagenorma.eu/features/pacing/): Set start/end dates, volume, and working days; compare Planned Daily Pace vs Required Daily Pace to stay on schedule.
+- [QA & Glossary Analysis](https://pagenorma.eu/features/analysis/): Side-by-side source/translation review, concordance/glossary extraction, term-occurrence checks, and QA comments without rewriting prose.
+- [Earnings Tracking](https://pagenorma.eu/features/metrics/): Per-project and monthly earnings calculated from tracked progress and project rates.
+- [File & Doc Integrations](https://pagenorma.eu/features/integrations/): Import source ePub/PDF for volume and sync translation progress from Google Docs or Word/document files.
+- [Multi-Language Support](https://pagenorma.eu/features/multilanguage/): Workspace for Latin-script language pairs with side-by-side view, searchable glossary/concordance, and QA.
+- [Translation Notes](https://pagenorma.eu/features/translation-notes/): Keep terminology/style/context notes attached to a project.
+- [Export Comments](https://pagenorma.eu/features/export-comments/): Export QA comments to Word or Google Docs for editor/collaborator review.
+
+## How it works
+
+1. Bring in your book: add a source ePub or PDF, then connect the Word document or Google Doc you write in.
+2. Set the pace and the money: enter deadline, daily target, weekends, and deductions; pagenorma calculates required pace and net earnings.
+3. Write, refresh, review: refresh translation to update progress, then use side-by-side view for glossary, concordance, and inline QA comments.
+
+## Support topics
+
+- [Getting Started](https://pagenorma.eu/support/): What pagenorma does, plans, and orientation.
+- [Projects & Dashboard](https://pagenorma.eu/support/): Create/manage projects, understand the project card, standard pages, supported formats, refresh progress, mark completed.
+- [Earnings & Analytics](https://pagenorma.eu/support/): Monthly earnings and deductions.
+- [Account & Sign-in](https://pagenorma.eu/support/): Create account, sign-in methods, email verification, password reset, delete account.
+- [Connections](https://pagenorma.eu/support/): Google Docs, local document files, and Hugging Face.
+- [AI Translation Analysis](https://pagenorma.eu/support/): Run analysis, choose pages, read side-by-side view with AI commentary, translator's notes.
+- [Glossary & Thesaurus](https://pagenorma.eu/support/): Project glossary, quality assessments, thesaurus (14 languages).
+- [Allowance, Tokens & Vouchers](https://pagenorma.eu/support/): Monthly allowance, tokens, vouchers, limits.
+- [Your Data, Backup & Privacy](https://pagenorma.eu/support/): Where data is stored, backup/restore (JSON export/import), privacy and AI processing.
+- [Troubleshooting](https://pagenorma.eu/support/): Common problems and error messages.
+
+## Blog
+
+- [Export your analysis to Word or Google Docs](https://pagenorma.eu/blog/2026/11/20/export-your-analysis-to-word-or-google-docs/) (2026-11-20): Export AI analysis with commentary to .docx or Google Docs.
+- [Translator's notes: a margin for every paragraph](https://pagenorma.eu/blog/2026/12/04/translator-notes/) (2026-12-04): Side-by-side source/translation/notes view with paragraph-aligned notes stored locally.
+
+## Optional
+
+- [pagenorma comparison](https://pagenorma.eu/#comparison): How pagenorma compares with standard CAT tools and spreadsheets (pacing, imports, standard-page metrics, earnings forecast, concordance, review, glossary, thesaurus, pricing, privacy, backup).
+- [Sitemap](https://pagenorma.eu/sitemap.xml): Machine-readable list of site URLs.
+- [RSS feed](https://pagenorma.eu/feed.xml): Blog updates feed.
