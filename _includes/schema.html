@@ -1,0 +1,409 @@
+{%- assign seo_title = page.seo_title | default: page.title | default: site.title | default: "pagenorma" -%}
+{%- assign seo_description = page.description | default: site.description | strip_html | strip_newlines | strip -%}
+{%- assign seo_image = page.hero_image | default: page.thumbnail | default: page.image | default: page.og_image | default: site.default_og_image -%}
+{%- if seo_image -%}
+  {%- if seo_image contains "://" -%}
+    {%- assign seo_image_url = seo_image -%}
+  {%- else -%}
+    {%- assign seo_image_url = seo_image | absolute_url -%}
+  {%- endif -%}
+{%- endif -%}
+{%- assign page_url = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- assign page_id = page_url | append: "#webpage" -%}
+{%- assign breadcrumb_id = page_url | append: "#breadcrumb" -%}
+{%- assign org_id = site.url | append: "/#organization" -%}
+{%- assign website_id = site.url | append: "/#website" -%}
+{%- assign person_id = site.url | append: "/#person" -%}
+{%- assign software_id = site.url | append: "/#software" -%}
+{%- assign blog_id = site.url | append: "/blog/#blog" -%}
+{%- assign logo_url = site.data.company.logo | absolute_url -%}
+{%- assign author = site.data.authors[page.author] | default: site.data.authors.davor -%}
+{%- assign is_post = false -%}
+{%- if page.collection == "posts" or page.layout == "post" -%}{%- assign is_post = true -%}{%- endif -%}
+{%- assign is_support = false -%}
+{%- if page.layout == "support-article" -%}{%- assign is_support = true -%}{%- endif -%}
+{%- assign is_faq = false -%}
+{%- if page.permalink == "/faq/" -%}{%- assign is_faq = true -%}{%- endif -%}
+{%- assign is_home = false -%}
+{%- if page.path == "index.html" -%}{%- assign is_home = true -%}{%- endif -%}
+{%- assign is_about = false -%}
+{%- if page.permalink == "/about/" -%}{%- assign is_about = true -%}{%- endif -%}
+{%- assign is_contact = false -%}
+{%- if page.permalink == "/contact/" -%}{%- assign is_contact = true -%}{%- endif -%}
+{%- assign page_type = "WebPage" -%}
+{%- if is_post -%}{%- assign page_type = "WebPage" -%}
+{%- elsif is_faq -%}{%- assign page_type = "FAQPage" -%}
+{%- elsif is_about -%}{%- assign page_type = "AboutPage" -%}
+{%- elsif is_contact -%}{%- assign page_type = "ContactPage" -%}
+{%- elsif page.permalink == "/blog/" or page.category -%}{%- assign page_type = "CollectionPage" -%}
+{%- elsif page.permalink == "/features/" -%}{%- assign page_type = "CollectionPage" -%}
+{%- elsif page.permalink == "/support/" -%}{%- assign page_type = "CollectionPage" -%}
+{%- endif -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "ProfessionalService"],
+      "@id": "https://diotref.hr/#organization",
+      "name": {{ site.data.company.parent_organization.name | jsonify }},
+      "legalName": {{ site.data.company.parent_organization.legal_name | jsonify }},
+      "url": {{ site.data.company.parent_organization.url | jsonify }},
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": {{ site.data.company.parent_organization.identifier_name | jsonify }},
+        "value": {{ site.data.company.parent_organization.identifier | jsonify }}
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": {{ site.data.company.parent_organization.address_locality | jsonify }},
+        "addressCountry": {{ site.data.company.parent_organization.address_country | jsonify }}
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": {{ site.data.company.parent_organization.geo_lat }},
+        "longitude": {{ site.data.company.parent_organization.geo_lng }}
+      },
+      "hasMap": {{ site.data.company.parent_organization.has_map | jsonify }},
+      "sameAs": {{ site.data.company.parent_organization.same_as | jsonify }},
+      "founder": { "@id": {{ person_id | jsonify }} },
+      "owns": { "@id": {{ software_id | jsonify }} },
+      "brand": { "@id": {{ org_id | jsonify }} }
+    },
+    {
+      "@type": "Organization",
+      "@id": {{ org_id | jsonify }},
+      "name": {{ site.data.company.name | jsonify }},
+      "url": {{ site.data.company.url | jsonify }},
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ logo_url | jsonify }},
+        "width": 512,
+        "height": 512
+      },
+      "image": {{ logo_url | jsonify }},
+      "sameAs": {{ site.data.company.same_as | jsonify }},
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "url": {{ site.data.company.email_contact_url | jsonify }},
+        "availableLanguage": ["en"]
+      },
+      "founder": { "@id": {{ person_id | jsonify }} },
+      "parentOrganization": { "@id": "https://diotref.hr/#organization" }
+    },
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": {{ author.name | jsonify }},
+      "url": {{ author.url | jsonify }},
+      "sameAs": {{ author.same_as | jsonify }},
+      "jobTitle": {{ author.job_title | jsonify }},
+      "worksFor": { "@id": {{ org_id | jsonify }} },
+      "affiliation": { "@id": "https://diotref.hr/#organization" },
+      "knowsAbout": ["literary translation", "translation quality assurance", "terminology management", "translation project management"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ website_id | jsonify }},
+      "url": {{ site.url | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "description": {{ site.description | strip_newlines | strip | jsonify }},
+      "inLanguage": "en",
+      "publisher": { "@id": {{ org_id | jsonify }} }
+    },
+    {
+      "@type": {{ page_type | jsonify }},
+      "@id": {{ page_id | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "name": {{ seo_title | jsonify }},
+      "description": {{ seo_description | jsonify }},
+      "isPartOf": { "@id": {{ website_id | jsonify }} },
+      {% if seo_image_url %}"primaryImageOfPage": { "@type": "ImageObject", "url": {{ seo_image_url | jsonify }} },{% endif %}
+      "inLanguage": "en"
+      {% if is_about %},"about": [{ "@id": {{ org_id | jsonify }} }, { "@id": {{ person_id | jsonify }} }, { "@id": {{ software_id | jsonify }} }], "mainEntity": { "@id": {{ person_id | jsonify }} }{% endif %}
+      {% if is_contact %},"about": { "@id": {{ org_id | jsonify }} }, "mainEntity": { "@id": {{ org_id | jsonify }} }{% endif %}
+      {% if page.last_modified_at %},"dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}{% endif %}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": {{ breadcrumb_id | jsonify }},
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": {{ site.url | append: "/" | jsonify }} }
+        {%- assign pos = 2 -%}
+        {%- if is_post -%}
+        ,{ "@type": "ListItem", "position": {{ pos }}, "name": "Blog", "item": {{ "/blog/" | absolute_url | jsonify }} }
+        {%- assign pos = pos | plus: 1 -%}
+        {%- assign category_slug = page.categories.first -%}
+        {%- if category_slug -%}
+        {%- assign category_meta = site.data.blog_categories | where: "slug", category_slug | first -%}
+        ,{ "@type": "ListItem", "position": {{ pos }}, "name": {% if category_meta %}{{ category_meta.title | jsonify }}{% else %}{{ category_slug | capitalize | jsonify }}{% endif %}, "item": {{ "/blog/category/" | append: category_slug | append: "/" | absolute_url | jsonify }} }
+        {%- assign pos = pos | plus: 1 -%}
+        {%- endif -%}
+        ,{ "@type": "ListItem", "position": {{ pos }}, "name": {{ page.title | jsonify }}, "item": {{ page_url | jsonify }} }
+        {%- elsif is_support -%}
+        ,{ "@type": "ListItem", "position": {{ pos }}, "name": "Support", "item": {{ "/support/" | absolute_url | jsonify }} }
+        {%- assign pos = pos | plus: 1 -%}
+        ,{ "@type": "ListItem", "position": {{ pos }}, "name": {{ page.category | jsonify }}, "item": {{ page_url | jsonify }} }
+        {%- elsif page.parent_title and page.parent_url -%}
+        ,{ "@type": "ListItem", "position": {{ pos }}, "name": {{ page.parent_title | jsonify }}, "item": {{ page.parent_url | absolute_url | jsonify }} }
+        {%- assign pos = pos | plus: 1 -%}
+        ,{ "@type": "ListItem", "position": {{ pos }}, "name": {{ page.title | jsonify }}, "item": {{ page_url | jsonify }} }
+        {%- elsif page.url != "/" -%}
+        ,{ "@type": "ListItem", "position": {{ pos }}, "name": {{ page.title | jsonify }}, "item": {{ page_url | jsonify }} }
+        {%- endif -%}
+      ]
+    }
+    ,{
+      "@type": ["SoftwareApplication", "Product"],
+      "@id": {{ software_id | jsonify }},
+      "name": "pagenorma",
+      "url": {{ site.url | append: "/" | jsonify }},
+      "description": {{ site.description | strip_newlines | strip | jsonify }},
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Translation management software",
+      "operatingSystem": "Web",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "slogan": "Know where you are on pace, pay, and prose.",
+      "image": {{ "/assets/images/mockup1.webp" | absolute_url | jsonify }},
+      "screenshot": {{ "/assets/images/mockup1.webp" | absolute_url | jsonify }},
+      "publisher": { "@id": {{ org_id | jsonify }} },
+      "brand": { "@id": {{ org_id | jsonify }} },
+      "creator": { "@id": {{ person_id | jsonify }} },
+      "featureList": [
+        {%- for feat in site.data.features.features_list -%}
+        {{ feat.title | jsonify }}{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]{% if is_home %},
+      "offers": {
+        "@type": "OfferCatalog",
+        "name": "pagenorma plans",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "pagenorma S",
+            "sku": "PAGENORMA-S",
+            "price": "0",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": {{ "/support/getting-started/plans-pagenorma-s-and-qs/" | absolute_url | jsonify }},
+            "description": "Free plan with project tracking and a monthly AI allowance."
+          },
+          {
+            "@type": "Offer",
+            "name": "pagenorma QS Monthly",
+            "sku": "PAGENORMA-QS-MONTHLY",
+            "price": "9",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/PreOrder",
+            "url": {{ "/contact/" | absolute_url | jsonify }},
+            "description": "QS plan under development. Unlimited AI analysis, glossary and thesaurus. No Hugging Face token needed.",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "9",
+              "priceCurrency": "EUR",
+              "unitText": "MONTH",
+              "billingDuration": "P1M"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "pagenorma QS Yearly",
+            "sku": "PAGENORMA-QS-YEARLY",
+            "price": "90",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/PreOrder",
+            "url": {{ "/contact/" | absolute_url | jsonify }},
+            "description": "QS plan under development. Unlimited AI analysis, glossary and thesaurus. No Hugging Face token needed.",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "90",
+              "priceCurrency": "EUR",
+              "unitText": "YEAR",
+              "billingDuration": "P1Y"
+            }
+          }
+        ]
+      }{% endif %}
+    }
+    {%- if is_home -%}
+    ,{
+      "@type": "HowTo",
+      "@id": {{ page_url | append: "#howto" | jsonify }},
+      "name": {{ site.data.how_it_works.heading | jsonify }},
+      "description": {{ site.data.how_it_works.subheading | jsonify }},
+      "step": [
+        {%- for step in site.data.how_it_works.steps -%}
+        {
+          "@type": "HowToStep",
+          "position": {{ forloop.index }},
+          "name": {{ step.title | jsonify }},
+          "text": {{ step.description | jsonify }},
+          "url": {{ step.link_url | absolute_url | jsonify }}
+        }{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": {{ page_url | append: "#faq" | jsonify }},
+      "mainEntity": [
+        {%- for item in site.data.home_faq -%}
+        {
+          "@type": "Question",
+          "name": {{ item.question | jsonify }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ item.answer | strip_newlines | strip | jsonify }} }
+        }{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]
+    }
+    {%- endif -%}
+    {%- if is_post -%}
+    ,{
+      "@type": "Blog",
+      "@id": {{ blog_id | jsonify }},
+      "url": {{ "/blog/" | absolute_url | jsonify }},
+      "name": {{ site.title | append: " blog" | jsonify }},
+      "publisher": { "@id": {{ org_id | jsonify }} },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": {{ page_url | append: "#article" | jsonify }},
+      "headline": {{ page.title | jsonify }},
+      "description": {{ seo_description | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "mainEntityOfPage": { "@id": {{ page_id | jsonify }} },
+      "isPartOf": { "@id": {{ blog_id | jsonify }} },
+      "image": [{% if seo_image_url %}{{ seo_image_url | jsonify }}{% else %}{{ logo_url | jsonify }}{% endif %}],
+      "author": { "@id": {{ person_id | jsonify }} },
+      "publisher": { "@id": {{ org_id | jsonify }} },
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+      "inLanguage": "en"
+      {%- assign cat = page.categories.first -%}
+      {%- if cat -%}
+      , "articleSection": {{ cat | jsonify }}
+      {%- endif -%}
+    }
+    {%- endif -%}
+
+    {%- if is_faq -%}
+    ,{
+      "@type": "FAQPage",
+      "@id": {{ page_url | append: "#faq" | jsonify }},
+      "mainEntity": [
+      {%- assign first = true -%}
+      {%- for group in site.data.faq -%}
+        {%- for item in group.items -%}
+        {%- unless first -%},{%- endunless -%}{%- assign first = false -%}
+        {
+          "@type": "Question",
+          "name": {{ item.question | jsonify }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ item.answer | markdownify | strip_html | strip_newlines | strip | jsonify }} }
+        }
+        {%- endfor -%}
+      {%- endfor -%}
+      ]
+    }
+    {%- endif -%}
+
+    {%- if page.url contains '/features/' and page.url != '/features/' -%}
+    {%- assign feature_howto = nil -%}
+    {%- if page.url == '/features/pacing/' -%}
+      {%- assign feature_howto = "Set up your project. Enter your start date, deadline, total volume (pages, words, or characters), and the days you plan to work.|Log your progress as you translate. Update your progress from your working document and compare planned vs. delivered work.|See the pace you really need. The dashboard shows Planned Daily Pace alongside Required Daily Pace.|Adjust before it is urgent. When you fall behind, the required pace rises immediately." | split: "|" -%}
+      {%- assign feature_howto_names = "Set up your project|Log your progress as you translate|See the pace you really need|Adjust before it is urgent" | split: "|" -%}
+    {%- elsif page.url == '/features/analysis/' -%}
+      {%- assign feature_howto_names = "Load your source and translation|Generate a glossary and concordance|Check occurrences in context|Review with QA comments" | split: "|" -%}
+      {%- assign feature_howto = "Load your source and translation so you can review the original and your translation together.|Generate a glossary and concordance to see terms and phrases across the whole manuscript.|Search a term, jump to every occurrence, and compare how it was rendered in source and translation.|Run QA checks and leave comments that point to the exact place in the text without rewriting your prose." | split: "|" -%}
+    {%- elsif page.url == '/features/integrations/' -%}
+      {%- assign feature_howto_names = "Add your source file|Connect your working document|Sync progress|Work where you already work" | split: "|" -%}
+      {%- assign feature_howto = "Import your source manuscript (ePub or PDF) so pagenorma can determine absolute volume.|Link the Google Doc or Word document where you do your translation.|Refresh your translation progress so pace and earnings stay up to date as you write.|Keep translating in your preferred editor while pagenorma tracks the numbers." | split: "|" -%}
+    {%- elsif page.url == '/features/metrics/' -%}
+      {%- assign feature_howto_names = "Set your rate per project|Track progress as usual|See earnings per project and per month|Plan with confidence" | split: "|" -%}
+      {%- assign feature_howto = "Enter the rate for each translation (per page, word, or character) when you set up the project.|As you log translation progress, pagenorma knows how much work you have delivered.|See a clear breakdown of income for each project and a monthly total across all your work.|Combine earnings with pacing to understand when you will finish and what the month will look like financially." | split: "|" -%}
+    {%- elsif page.url == '/features/multilanguage/' -%}
+      {%- assign feature_howto_names = "Set up your language pair|Work side by side|Use the glossary and concordance|Run QA with context" | split: "|" -%}
+      {%- assign feature_howto = "Create a project for any source and target language that uses a Latin script.|Review your translation next to the source text so context is always visible.|Search terms across the manuscript and see every occurrence, regardless of language pair.|Use QA commentary and checks to spot issues while keeping the full sentence in view." | split: "|" -%}
+    {%- elsif page.url == '/features/translation-notes/' -%}
+      {%- assign feature_howto_names = "Add notes as you translate|Keep notes tied to the project|Find decisions later|Stay consistent across the whole book" | split: "|" -%}
+      {%- assign feature_howto = "Capture terminology choices, style decisions, and contextual reminders right when they come up.|Keep notes alongside the manuscript work, not in a separate notebook or scattered files.|When a question comes back later, your earlier reasoning is easy to locate.|Use notes together with glossary and QA tools to keep voice and terminology steady over a long manuscript." | split: "|" -%}
+    {%- elsif page.url == '/features/export-comments/' -%}
+      {%- assign feature_howto_names = "Review and comment in pagenorma|Choose what to share|Export to Word or Google Docs|Close the loop" | split: "|" -%}
+      {%- assign feature_howto = "Add QA comments as you check terminology, consistency, and problem passages.|Keep the comments that matter for the editor, proofreader, or collaborator.|Move comments into a Word or Google Docs document so feedback lives where review happens.|Collaborators work in familiar tools while your source of truth stays organized in pagenorma." | split: "|" -%}
+    {%- endif -%}
+    {%- if feature_howto -%}
+    ,{
+      "@type": "HowTo",
+      "@id": {{ page_url | append: "#howto" | jsonify }},
+      "name": {{ page.heading | default: page.title | jsonify }},
+      "description": {{ seo_description | jsonify }},
+      "step": [
+        {%- for text in feature_howto -%}
+        {
+          "@type": "HowToStep",
+          "position": {{ forloop.index }},
+          "name": {{ feature_howto_names[forloop.index0] | jsonify }},
+          "text": {{ text | jsonify }}
+        }{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]
+    }
+    {%- endif -%}
+    ,{
+      "@type": "TechArticle",
+      "@id": {{ page_url | append: "#article" | jsonify }},
+      "headline": {{ page.heading | default: page.title | jsonify }},
+      "description": {{ seo_description | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "mainEntityOfPage": { "@id": {{ page_id | jsonify }} },
+      "author": { "@id": {{ person_id | jsonify }} },
+      "publisher": { "@id": {{ org_id | jsonify }} },
+      "inLanguage": "en"
+      {%- if page.last_modified_at -%}
+      ,"dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}
+      {%- endif -%}
+    }
+    {%- endif -%}
+
+    {%- if is_support -%}
+    ,{
+      "@type": "TechArticle",
+      "@id": {{ page_url | append: "#article" | jsonify }},
+      "headline": {{ page.title | jsonify }},
+      "description": {{ seo_description | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "mainEntityOfPage": { "@id": {{ page_id | jsonify }} },
+      "author": { "@id": {{ person_id | jsonify }} },
+      "publisher": { "@id": {{ org_id | jsonify }} },
+      "inLanguage": "en",
+      "articleSection": {{ page.category | jsonify }}
+      {%- if page.last_modified_at -%}
+      ,"dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},
+      "datePublished": {{ page.last_modified_at | date_to_xmlschema | jsonify }}
+      {%- endif -%}
+    }
+    {%- endif -%}
+
+    {%- if page.layout == 'article' and page.permalink != '/about/' and page.permalink != '/contact/' and page.url != '/features/' -%}
+    ,{
+      "@type": "Article",
+      "@id": {{ page_url | append: "#article" | jsonify }},
+      "headline": {{ page.heading | default: page.title | jsonify }},
+      "description": {{ seo_description | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "mainEntityOfPage": { "@id": {{ page_id | jsonify }} },
+      "author": { "@id": {{ person_id | jsonify }} },
+      "publisher": { "@id": {{ org_id | jsonify }} },
+      "inLanguage": "en"
+      {%- if page.last_modified_at -%}
+      ,"dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},
+      "datePublished": {{ page.last_modified_at | date_to_xmlschema | jsonify }}
+      {%- endif -%}
+    }
+    {%- endif -%}
+  ]
+}
+</script>

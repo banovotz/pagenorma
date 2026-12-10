@@ -14,11 +14,13 @@ plans:
     link_url: "/support/getting-started/plans-pagenorma-s-and-qs/"
 
   - name: "pagenorma QS"
-    price: "Unrestricted"
+    price: "€9 / month or €90 / year"
+    badge: "Under development"
     points:
       - "Unlimited AI analysis, glossary and thesaurus"
       - "No Hugging Face token needed"
       - "The same local-first projects and backups"
+      - "QS is currently under development"
     link_title: "Ask about QS access"
     link_url: "/contact/"
 

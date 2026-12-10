@@ -355,6 +355,7 @@ description: pagenorma is a browser-based workspace for literary translation man
     <div class="access-grid">
       {% for plan in access.plans %}
         <div class="access-card" data-reveal style="--reveal-delay: {{ forloop.index0 | times: 0.12 }}s">
+          {% if plan.badge %}<p class="feature-badge">{{ plan.badge }}</p>{% endif %}
           <h3 class="access-plan-name">{{ plan.name }}</h3>
           <p class="access-plan-price">{{ plan.price }}</p>
           <ul class="access-list">

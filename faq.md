@@ -57,15 +57,3 @@ permalink: /faq/
   })();
 </script>
 
-{% comment %} FAQPage structured data for search engines {% endcomment %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-  {% assign first = true %}{% for group in site.data.faq %}{% for item in group.items %}{% unless first %},{% endunless %}{% assign first = false %}
-    {"@type": "Question", "name": {{ item.question | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ item.answer | markdownify | strip_html | strip_newlines | jsonify }}}}
-  {% endfor %}{% endfor %}
-  ]
-}
-</script>

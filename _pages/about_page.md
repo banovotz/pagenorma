@@ -44,7 +44,7 @@ pagenorma is a product of **Diotref**, a sole proprietorship registered in Osije
 
 * **Company page:** [diotref.hr](http://diotref.hr/){: target="_blank" rel="noopener noreferrer"}
 * **pagenorma on LinkedIn:** [linkedin.com/company/pagenorma](https://www.linkedin.com/company/pagenorma/){: target="_blank" rel="noopener noreferrer"}
-* **Davor Banović (founder) on LinkedIn:** [linkedin.com/in/davorbanovic](https://www.linkedin.com/in/davorbanovic/){: target="_blank" rel="noopener noreferrer"}
+* **Davor Banovic (founder) on LinkedIn:** [linkedin.com/in/davorbanovic](https://www.linkedin.com/in/davorbanovic/){: target="_blank" rel="noopener noreferrer"}
 * **Personal blog:** [davorbanovic.com/blog](https://davorbanovic.com/blog/){: target="_blank" rel="noopener noreferrer"}
 
 ## Get in Touch

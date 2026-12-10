@@ -5,6 +5,7 @@ layout: page
   <nav class="breadcrumbs"><a href="{{ '/support/' | relative_url }}">Support</a> › {{ page.category }}</nav>
   <h1 class="support-title">{{ page.title }}</h1>
   {% if page.applies_to %}<p class="applies-to">Applies to: {{ page.applies_to | join: ", " }}</p>{% endif %}
+  <p class="article-updated"><span class="article-byline">By D.B.</span></p>
   {{ content }}
   {% if page.related %}
   <aside class="related">

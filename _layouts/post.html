@@ -22,18 +22,26 @@ layout: default
         <p class="post-lede">{{ page.description }}</p>
       {% endif %}
 
-      {% if page.date %}
-        <p class="post-meta">
-          <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
-          {% if page.categories %}
-            in
-            {% for cat in page.categories %}
-              {% assign cat_meta = site.data.blog_categories | where: "slug", cat | first %}
-              <a class="post-category" href="{{ '/blog/category/' | append: cat | append: '/' | relative_url }}">{% if cat_meta %}{{ cat_meta.title }}{% else %}{{ cat | capitalize }}{% endif %}</a>{% unless forloop.last %}, {% endunless %}
-            {% endfor %}
+      <p class="post-meta">
+        {% if page.author %}
+          {% assign post_author = site.data.authors[page.author] %}
+          {% if post_author %}
+            <span class="post-byline">By <a href="{{ post_author.url }}" rel="author noopener noreferrer" target="_blank">{{ post_author.name }}</a></span>
+            <span aria-hidden="true"> · </span>
           {% endif %}
-        </p>
-      {% endif %}
+        {% endif %}
+        {% if page.date %}
+          <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+        {% endif %}
+        {% if page.categories %}
+          <span> in
+          {% for cat in page.categories %}
+            {% assign cat_meta = site.data.blog_categories | where: "slug", cat | first %}
+            <a class="post-category" href="{{ '/blog/category/' | append: cat | append: '/' | relative_url }}">{% if cat_meta %}{{ cat_meta.title }}{% else %}{{ cat | capitalize }}{% endif %}</a>{% unless forloop.last %}, {% endunless %}
+          {% endfor %}
+          </span>
+        {% endif %}
+      </p>
     </header>
 
     {% if page.hero_image %}

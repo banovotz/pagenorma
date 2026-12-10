@@ -13,13 +13,13 @@
     - id: is-it-free
       question: Is pagenorma free?
       answer: |
-        Every account starts on **pagenorma S**, which is free. It includes a monthly allowance of AI use: 5 QA analysis pages, 5 glossary pages and 100 thesaurus searches. **pagenorma QS** has no monthly limits. Buying extra tokens is not available yet.
+        Every account starts on **pagenorma S**, which is free. It includes a monthly allowance of AI use: 5 QA analysis pages, 5 glossary pages and 100 thesaurus searches. **pagenorma QS** is under development and is planned at **€9/month or €90/year** with no monthly AI limits. Buying extra tokens is not available yet.
       links:
         - {title: "pagenorma S and pagenorma QS", url: /support/getting-started/plans-pagenorma-s-and-qs/}
     - id: s-vs-qs
       question: What is the difference between pagenorma S and QS?
       answer: |
-        On S, the AI features run through your own Hugging Face account or token and are limited by your monthly allowance. On QS, they run through pagenorma's own AI connection, so you need no Hugging Face token and have no limits. The logo at the top of the Dashboard shows which one you are using.
+        On S, the AI features run through your own Hugging Face account or token and are limited by your monthly allowance. On QS, they run through pagenorma's own AI connection, so you need no Hugging Face token and have no limits. QS is under development and planned at €9/month or €90/year. The logo at the top of the Dashboard shows which one you are using.
       links:
         - {title: "pagenorma S and pagenorma QS", url: /support/getting-started/plans-pagenorma-s-and-qs/}
     - id: need-account

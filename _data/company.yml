@@ -1,0 +1,24 @@
+name: "pagenorma"
+legal_name: "Diotref"
+url: "https://pagenorma.eu"
+logo: "/assets/images/pagenorma-logo-512.png"
+logo_svg: "/assets/icons/pagenorma-logo2.svg"
+email_contact_url: "https://pagenorma.eu/contact/"
+linkedin: "https://www.linkedin.com/company/pagenorma/"
+same_as:
+  - "https://www.linkedin.com/company/pagenorma/"
+founder: "davor"
+parent_organization:
+  name: "Diotref"
+  legal_name: "Diotref"
+  url: "http://diotref.hr/"
+  identifier: "99422468"
+  identifier_name: "MB"
+  address_locality: "Osijek"
+  address_country: "HR"
+  geo_lat: 45.5629467
+  geo_lng: 18.6163005
+  has_map: "https://maps.app.goo.gl/kBEfromojm7fSBvd8"
+  same_as:
+    - "http://diotref.hr/"
+    - "https://maps.app.goo.gl/kBEfromojm7fSBvd8"

@@ -48,7 +48,7 @@ related: [/faq/, /support/, /tos/]
   <ul class="support-card-links">
     <li><a href="http://diotref.hr/" target="_blank" rel="noopener noreferrer">Diotref company page</a></li>
     <li><a href="https://www.linkedin.com/company/pagenorma/" target="_blank" rel="noopener noreferrer">pagenorma on LinkedIn</a></li>
-    <li><a href="https://www.linkedin.com/in/davorbanovic/" target="_blank" rel="noopener noreferrer">Davor Banović (founder) on LinkedIn</a></li>
-    <li><a href="https://davorbanovic.com/blog/" target="_blank" rel="noopener noreferrer">Davor Banović&rsquo;s personal blog</a></li>
+    <li><a href="https://www.linkedin.com/in/davorbanovic/" target="_blank" rel="noopener noreferrer">Davor Banovic (founder) on LinkedIn</a></li>
+    <li><a href="https://davorbanovic.com/blog/" target="_blank" rel="noopener noreferrer">Davor Banovic&rsquo;s personal blog</a></li>
   </ul>
 </section>

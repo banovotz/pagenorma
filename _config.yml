@@ -63,8 +63,14 @@ defaults:
       path: "support"
     values:
       layout: "support-article"
+      author: "davor"
   - scope:
       path: ""
       type: "posts"
     values:
       layout: "post"
+      author: "davor"
+  - scope:
+      path: "_pages/features"
+    values:
+      author: "davor"
