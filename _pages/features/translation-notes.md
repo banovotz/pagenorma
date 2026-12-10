@@ -2,7 +2,7 @@
 layout: article
 title: Translation Notes
 seo_title: "Keep Translation Notes in One Place | pagenorma"
-heading: "Keep your translation notes in one place."
+heading: "Translation Notes"
 description: "Capture terminology decisions, style choices, and context as you translate. Keep all your project notes in one place so nothing gets lost across scattered documents."
 permalink: /features/translation-notes/
 image: /assets/images/mockup9.webp
@@ -15,10 +15,11 @@ related:
   - /features/multilanguage/
   - /faq/
 ---
+## Keep your translation notes in one place.
 
 Long translations generate a trail of decisions: why a term was chosen, how a character speaks, what an editor agreed. When those notes live in emails and loose documents, they disappear when you need them most. pagenorma keeps your translation notes with the project.
 
-## How it works
+### How it works
 
 1. **Add notes as you translate.** Capture terminology choices, style decisions, and contextual reminders right when they come up.
 2. **Keep notes tied to the project.** Notes live alongside the manuscript work, not in a separate notebook or scattered files.
@@ -30,7 +31,7 @@ Long translations generate a trail of decisions: why a term was chosen, how a ch
   <figcaption>Project notes stay close to the work, so decisions are easy to reuse.</figcaption>
 </figure>
 
-## Why translators rely on it
+### Why translators rely on it
 
 - **Nothing gets lost.** One place for decisions instead of scattered docs, chats, and margins.
 - **Faster recall.** Return to a project after a break and pick up the thread immediately.

@@ -2,7 +2,7 @@
 layout: article
 title: Export Comments
 seo_title: "Export Translation Comments to Word or Google Docs | pagenorma"
-heading: "Export comments to Word or Google Docs."
+heading: "Export Comments"
 description: "Turn in-app QA comments into actionable feedback. Export translation comments to Word or Google Docs so editors and collaborators can review them where they already work."
 permalink: /features/export-comments/
 image: /assets/images/mockup10.webp
@@ -15,10 +15,11 @@ related:
   - /features/integrations/
   - /faq/
 ---
+## Export comments to Word or Google Docs.
 
 QA comments are most useful when the right people can see them. pagenorma lets you take comments out of the app and into the documents your editors and collaborators already use.
 
-## How it works
+### How it works
 
 1. **Review and comment in pagenorma.** Add QA comments as you check terminology, consistency, and problem passages.
 2. **Choose what to share.** Keep the comments that matter for the editor, proofreader, or collaborator.
@@ -30,7 +31,7 @@ QA comments are most useful when the right people can see them. pagenorma lets y
   <figcaption>Export QA comments to the document formats your collaborators already use.</figcaption>
 </figure>
 
-## Why translators rely on it
+### Why translators rely on it
 
 - **Collaboration without friction.** Editors don’t need to learn a new tool to see your comments.
 - **Feedback stays actionable.** Comments reach the document where revisions actually happen.

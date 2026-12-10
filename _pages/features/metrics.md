@@ -2,7 +2,7 @@
 layout: article
 title: Earnings Tracking
 seo_title: "Track Translation Earnings Across Projects | pagenorma"
-heading: "See what every project really earns."
+heading: "Earnings Tracking"
 description: "Automatically calculate per-project and monthly earnings from your translation work. No spreadsheets, no manual formulas."
 permalink: /features/metrics/
 image: /assets/images/mockup4.webp
@@ -14,10 +14,11 @@ related:
   - /features/integrations/
   - /faq/
 ---
+## See what every project really earns.
 
 Translators juggle multiple books, rates, and deadlines. Knowing what you actually earned this month shouldn’t require another spreadsheet. pagenorma calculates earnings from the work you already track.
 
-## How it works
+### How it works
 
 1. **Set your rate per project.** Enter the rate for each translation (per page, word, or character) when you set up the project.
 2. **Track progress as usual.** As you log your translation progress, pagenorma knows how much work you’ve delivered.
@@ -29,7 +30,7 @@ Translators juggle multiple books, rates, and deadlines. Knowing what you actual
   <figcaption>A clear monthly earnings overview across all your active projects.</figcaption>
 </figure>
 
-## Why translators rely on it
+### Why translators rely on it
 
 - **No manual formulas.** Earnings update from your real progress — no copy-pasting counts into a spreadsheet.
 - **Per-project clarity.** See exactly what each book contributes to your income.

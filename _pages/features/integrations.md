@@ -2,7 +2,7 @@
 layout: article
 title: File & Doc Integrations
 seo_title: "ePub, PDF, Word & Google Docs Integration for Translators | pagenorma"
-heading: "Connect your translation manuscript. Sync progress."
+heading: "File & Doc Integrations"
 description: "Parse ePub/PDF source files for absolute volume and sync live progress from your Google Doc or Word translation. No manual counting."
 permalink: /features/integrations/
 image: /assets/images/mockup7.webp
@@ -15,10 +15,11 @@ related:
   - /features/analysis/
   - /faq/
 ---
+## Connect your translation manuscript. Sync progress.
 
 Manual page counting is fragile. pagenorma connects to the files you already use so your project volume and progress stay accurate without extra work.
 
-## How it works
+### How it works
 
 1. **Add your source file.** Import your source manuscript (ePub or PDF) so pagenorma can determine the absolute volume of the work.
 2. **Connect your working document.** Link the Google Doc or Word document where you do your translation.
@@ -30,7 +31,7 @@ Manual page counting is fragile. pagenorma connects to the files you already use
   <figcaption>Connect a source file and your working document to keep volume and progress in sync.</figcaption>
 </figure>
 
-## Why translators rely on it
+### Why translators rely on it
 
 - **Accurate volume from the source.** Parsing the source file gives you a real baseline for pacing, not a rough estimate.
 - **Real-time progress.** No more manual updates every evening — your numbers reflect the work you actually did.

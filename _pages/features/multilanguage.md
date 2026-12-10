@@ -2,7 +2,7 @@
 layout: article
 title: Multi-Language Support
 seo_title: "Multilingual Translation Workspace for Latin Scripts | pagenorma"
-heading: "One workspace for every language pair."
+heading: "Multi-Language Support"
 description: "Translate across Latin-script languages with side-by-side view, a searchable concordance glossary, and smart QA commentary regardless of language pair."
 permalink: /features/multilanguage/
 image: /assets/images/mockup5.webp
@@ -15,10 +15,11 @@ related:
   - /features/pacing/
   - /faq/
 ---
+## One workspace for every language pair.
 
 Literary translators work across many language pairs. pagenorma is built to support that reality, with tools that work the same way no matter which Latin-script languages you translate between.
 
-## How it works
+### How it works
 
 1. **Set up your language pair.** Create a project for any source and target language that uses a Latin script.
 2. **Work side by side.** Review your translation next to the source text so context is always visible while you check a passage.
@@ -30,7 +31,7 @@ Literary translators work across many language pairs. pagenorma is built to supp
   <figcaption>Side-by-side view, glossary, and QA tools work across your language pairs.</figcaption>
 </figure>
 
-## Why translators rely on it
+### Why translators rely on it
 
 - **Latin scripts covered.** Work across the Latin-script language pairs you actually translate.
 - **Consistent tools, any pair.** Side-by-side view, glossary, concordance, and QA behave the same way for every project.

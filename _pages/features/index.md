@@ -2,7 +2,7 @@
 layout: article
 title: Features
 seo_title: "pagenorma Features for Literary Translators"
-heading: "Built for the way translators actually work"
+heading: "Features"
 description: "Explore pagenorma features: smart pacing and deadlines, translation QA and glossary analysis, earnings tracking, file integrations, multilingual support, and local-first privacy."
 permalink: /features/
 parent_title: pagenorma
@@ -15,6 +15,7 @@ related:
   - /features/multilanguage/
   - /features/privacy/
 ---
+## Built for the way translators actually work
 
 pagenorma is a browser-based workspace for literary translators. Explore the features that help you track pace, protect your earnings, and keep long manuscripts consistent.
 
