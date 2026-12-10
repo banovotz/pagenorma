@@ -153,6 +153,9 @@ description: pagenorma is a browser-based workspace for literary translation man
         {% endif %}
           <h3 class="pain-title">{{ point.title }}</h3>
           <p class="pain-description">{{ point.description }}</p>
+          {% if point.link_title and point.link_url %}
+            <a class="feature-link" href="{{ point.link_url | relative_url }}">{{ point.link_title }} <span aria-hidden="true">→</span></a>
+          {% endif %}
         </div>
       {% endfor %}
     </div>
