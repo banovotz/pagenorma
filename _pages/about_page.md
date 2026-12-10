@@ -38,6 +38,15 @@ We believe your translated manuscripts and proprietary terminology belong strict
 
 ---
 
+## Company & Contact
+
+pagenorma is a product of **Diotref**, a sole proprietorship registered in Osijek, Croatia (MB 99422468).
+
+* **Company page:** [diotref.hr](http://diotref.hr/){: target="_blank" rel="noopener noreferrer"}
+* **pagenorma on LinkedIn:** [linkedin.com/company/pagenorma](https://www.linkedin.com/company/pagenorma/){: target="_blank" rel="noopener noreferrer"}
+* **Davor Banović (founder) on LinkedIn:** [linkedin.com/in/davorbanovic](https://www.linkedin.com/in/davorbanovic/){: target="_blank" rel="noopener noreferrer"}
+* **Personal blog:** [davorbanovic.com/blog](https://davorbanovic.com/blog/){: target="_blank" rel="noopener noreferrer"}
+
 ## Get in Touch
 
 Have questions, feature requests, or feedback on how to make pagenorma even better for your workflow? We’d love to hear from fellow translators.

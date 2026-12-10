@@ -38,3 +38,17 @@ related: [/faq/, /support/, /tos/]
     <button type="submit" class="btn-submit">Send Message</button>
   </form>
 </section>
+
+<section class="support-card">
+  <h2 class="support-card-title">Company & links</h2>
+  <p class="support-card-description">
+    pagenorma is a product of <strong>Diotref</strong>, a sole proprietorship registered in
+    Osijek, Croatia (MB 99422468).
+  </p>
+  <ul class="support-card-links">
+    <li><a href="http://diotref.hr/" target="_blank" rel="noopener noreferrer">Diotref company page</a></li>
+    <li><a href="https://www.linkedin.com/company/pagenorma/" target="_blank" rel="noopener noreferrer">pagenorma on LinkedIn</a></li>
+    <li><a href="https://www.linkedin.com/in/davorbanovic/" target="_blank" rel="noopener noreferrer">Davor Banović (founder) on LinkedIn</a></li>
+    <li><a href="https://davorbanovic.com/blog/" target="_blank" rel="noopener noreferrer">Davor Banović&rsquo;s personal blog</a></li>
+  </ul>
+</section>
