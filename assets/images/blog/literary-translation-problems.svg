@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc">
+  <title id="title">Three common literary translation problems</title>
+  <desc id="desc">Three cards representing flow, consistency, and planning challenges in literary translation work.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F5F0" />
+      <stop offset="100%" stop-color="#EFEAE2" />
+    </linearGradient>
+    <radialGradient id="glow" cx="20%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#E6F2F2" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#E6F2F2" stop-opacity="0" />
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#2C302E" flood-opacity="0.10" />
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#paper)" />
+  <rect width="1200" height="675" fill="url(#glow)" />
+  <g opacity="0.5" stroke="#008080" stroke-width="1.5" fill="none">
+    <circle cx="1080" cy="110" r="70" stroke-dasharray="8 9" />
+    <circle cx="120" cy="590" r="90" stroke-dasharray="10 10" />
+  </g>
+  <text x="600" y="112" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#008080">LITERARY TRANSLATION WORK</text>
+  <text x="600" y="152" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#2C302E">Three problems better software can solve</text>
+
+  <g filter="url(#cardShadow)" font-family="Inter, Helvetica, Arial, sans-serif">
+    <!-- Card 1 -->
+    <g transform="translate(110,210)">
+      <rect width="290" height="320" rx="16" fill="#FFFFFF" stroke="#E0DCD7" />
+      <rect x="28" y="30" width="56" height="56" rx="14" fill="#EAF6F6" />
+      <path d="M44 58 h24 M44 66 h18 M44 50 h24 M56 42 v32" stroke="#008080" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      <text x="28" y="128" font-size="13" font-weight="700" letter-spacing="1" fill="#008080">01  FLOW</text>
+      <text x="28" y="164" font-size="24" font-weight="700" fill="#2C302E">Segmentation</text>
+      <text x="28" y="194" font-size="24" font-weight="700" fill="#2C302E">breaks the prose</text>
+      <text x="28" y="236" font-size="14" fill="#5A625E">Sentence-by-sentence CAT</text>
+      <text x="28" y="258" font-size="14" fill="#5A625E">tools make it hard to reorder,</text>
+      <text x="28" y="280" font-size="14" fill="#5A625E">merge, and feel the paragraph.</text>
+    </g>
+    <!-- Card 2 -->
+    <g transform="translate(455,210)">
+      <rect width="290" height="320" rx="16" fill="#FFFFFF" stroke="#E0DCD7" />
+      <rect x="28" y="30" width="56" height="56" rx="14" fill="#EAF6F6" />
+      <path d="M46 48 h20 v8 H46 z M46 62 h20 v8 H46 z M46 76 h20 M70 52 h8 M70 66 h8" stroke="#008080" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="28" y="128" font-size="13" font-weight="700" letter-spacing="1" fill="#008080">02  CONSISTENCY</text>
+      <text x="28" y="164" font-size="24" font-weight="700" fill="#2C302E">Terms drift across</text>
+      <text x="28" y="194" font-size="24" font-weight="700" fill="#2C302E">a long manuscript</text>
+      <text x="28" y="236" font-size="14" fill="#5A625E">Names, repetitions, and coined</text>
+      <text x="28" y="258" font-size="14" fill="#5A625E">words tracked in spreadsheets</text>
+      <text x="28" y="280" font-size="14" fill="#5A625E">and memory.</text>
+    </g>
+    <!-- Card 3 -->
+    <g transform="translate(800,210)">
+      <rect width="290" height="320" rx="16" fill="#FFFFFF" stroke="#E0DCD7" />
+      <rect x="28" y="30" width="56" height="56" rx="14" fill="#EAF6F6" />
+      <circle cx="56" cy="58" r="16" stroke="#008080" stroke-width="2.2" fill="none"/>
+      <path d="M56 50 v9 l7 4" stroke="#008080" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      <text x="28" y="128" font-size="13" font-weight="700" letter-spacing="1" fill="#008080">03  PLANNING</text>
+      <text x="28" y="164" font-size="24" font-weight="700" fill="#2C302E">Deadlines and</text>
+      <text x="28" y="194" font-size="24" font-weight="700" fill="#2C302E">income are guesswork</text>
+      <text x="28" y="236" font-size="14" fill="#5A625E">Pace, page counts, and real</text>
+      <text x="28" y="258" font-size="14" fill="#5A625E">earnings calculated by hand</text>
+      <text x="28" y="280" font-size="14" fill="#5A625E">in separate spreadsheets.</text>
+    </g>
+  </g>
+</svg>
