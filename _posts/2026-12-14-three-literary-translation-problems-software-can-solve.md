@@ -4,7 +4,7 @@ title: "Three literary translation problems software can actually solve"
 date: 2026-12-14
 categories: [tips-tricks]
 description: "Literary translators often point to the same pain points: tools that break the flow of prose, consistency that lives in spreadsheets, and project admin done by hand. Here's how pagenorma approaches each one."
-hero_image: /assets/images/blog/literary-translation-problems.svg
+hero_image: /assets/images/blog/literary-translation-problems.png
 thumbnail: /assets/images/blog/literary-translation-problems.svg
 hero_image_alt: "Three cards showing flow, consistency, and planning problems in literary translation"
 ---
