@@ -309,6 +309,8 @@
       <input type="hidden" id="p-naslovnica-base64">
       <input type="hidden" id="p-slova-original">
       <input type="hidden" id="p-slova-prijevod">
+      <input type="hidden" id="p-rijeci-original">
+      <input type="hidden" id="p-rijeci-prijevod">
       <input type="hidden" id="p-last-synced">
 
       <!-- Urednički projekti po defaultu vide skraćeni obrazac; ovaj gumb
@@ -391,8 +393,9 @@
         <div class="preview-box-content">
           <img id="img-cover-preview" src="" alt="">
           <div>
-            <div><strong>Source (ePub/PDF):</strong> <span id="lbl-slova-orig">0</span> characters (~<span id="lbl-kartice-orig">0</span> standard pages)</div>
-            <div><strong>Translation:</strong> <span id="lbl-slova-doc">0</span> characters (~<span id="lbl-kartice-doc">0</span> standard pages)</div>
+            <div><strong>Source:</strong> <span id="lbl-rijeci-orig">0</span> words ≈ <span id="lbl-stranice-orig">0</span> pages</div>
+            <div><strong>Translation:</strong> <span id="lbl-rijeci-doc">0</span> words ≈ <span id="lbl-stranice-doc">0</span> pages</div>
+            <div class="text-muted" style="font-size:0.85em; margin-top:4px;"><span id="lbl-standard-opis">1800 chars (with spaces)</span> page standard</div>
           </div>
         </div>
       </div>
@@ -411,12 +414,29 @@
 
       <div class="grid-2">
         <div class="form-group">
-          <label for="p-ukupno">Source Standard Pages * (1800 chars = 1 page)</label>
+          <label class="setting-label" for="p-jedinica">Billing unit (this project)</label>
+          <select id="p-jedinica">
+            <option value="page">Standard pages</option>
+            <option value="word">Words</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="setting-label" for="p-standard-stranice">Page standard (this project)</label>
+          <select id="p-standard-stranice">
+            <option value="1800_with_spaces">1800 chars with spaces</option>
+            <option value="1500_without_spaces">1500 chars without spaces</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="form-group">
+          <label for="p-ukupno" id="label-p-ukupno">Source target (standard pages) *</label>
           <input type="number" step="0.01" id="p-ukupno" required placeholder="220" inputmode="decimal">
         </div>
 
         <div class="form-group">
-          <label for="p-honorar">Rate per Page (<span id="oznaka-valute-honorar">EUR</span>) *</label>
+          <label for="p-honorar" id="label-p-honorar">Rate per page (<span id="oznaka-valute-honorar">EUR</span>) *</label>
           <input type="number" step="0.01" id="p-honorar" required placeholder="12.50" inputmode="decimal">
         </div>
       </div>
@@ -612,19 +632,34 @@
       </div>
     </section>
 
-    <!-- SECTION 2: Standard Page Definition -->
+    <!-- SECTION 2: Standard Page & Billing Defaults -->
     <section class="settings-card">
-      <h3>Standard Page Definition</h3>
-      <p class="section-description">Select the standard standard page metric for character calculations.</p>
+      <h3>Standard Page &amp; Billing</h3>
+      <p class="section-description">Defaults for new projects. Existing projects keep their own settings. Financials follow the project setting; dashboard and AI analysis remain page-based.</p>
 
-      <div class="choice-option">
-        <input type="radio" id="kartica-1800" name="vrstaKartice" value="1800" checked>
-        <label for="kartica-1800"><strong>1800 characters with spaces</strong> (Standard European translation page standard)</label>
+      <div class="setting-group">
+        <label class="setting-label">Default billing unit (new projects):</label>
+        <div class="choice-option">
+          <input type="radio" id="obracun-stranice" name="jedinicaObracuna" value="page" checked>
+          <label for="obracun-stranice">Standard pages</label>
+        </div>
+        <div class="choice-option">
+          <input type="radio" id="obracun-rijeci" name="jedinicaObracuna" value="word">
+          <label for="obracun-rijeci">Words</label>
+        </div>
       </div>
 
-      <div class="choice-option choice-option-disabled" title="Option coming soon">
-        <input type="radio" id="kartica-1500" name="vrstaKartice" value="1500" disabled>
-        <label for="kartica-1500">1500 characters without spaces <em>(Coming soon)</em></label>
+      <div class="setting-group">
+        <label class="setting-label">Standard page definition:</label>
+        <div class="choice-option">
+          <input type="radio" id="kartica-1800" name="standardStranice" value="1800_with_spaces" checked>
+          <label for="kartica-1800"><strong>1800 characters with spaces</strong> (standard)</label>
+        </div>
+        <div class="choice-option">
+          <input type="radio" id="kartica-1500" name="standardStranice" value="1500_without_spaces">
+          <label for="kartica-1500"><strong>1500 characters without spaces</strong></label>
+        </div>
+        <p class="section-description compact">AI analysis/quota always uses the 1800-characters-with-spaces page.</p>
       </div>
     </section>
     <!-- SECTION 3: Hugging Face -->
