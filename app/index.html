@@ -416,7 +416,7 @@
         </div>
 
         <div class="form-group">
-          <label for="p-honorar">Rate per Page (€) *</label>
+          <label for="p-honorar">Rate per Page (<span id="oznaka-valute-honorar">EUR</span>) *</label>
           <input type="number" step="0.01" id="p-honorar" required placeholder="12.50" inputmode="decimal">
         </div>
       </div>
@@ -550,6 +550,42 @@
       </p>
 
       <div class="setting-group">
+        <label class="setting-label" for="postavka-valuta">Currency:</label>
+        <input type="text" id="postavka-valuta" list="popis-valuta" value="EUR" maxlength="3" autocomplete="off" spellcheck="false" placeholder="EUR">
+        <datalist id="popis-valuta">
+          <option value="EUR"></option>
+          <option value="USD"></option>
+          <option value="GBP"></option>
+          <option value="CHF"></option>
+          <option value="CAD"></option>
+          <option value="AUD"></option>
+          <option value="NZD"></option>
+          <option value="SEK"></option>
+          <option value="NOK"></option>
+          <option value="DKK"></option>
+          <option value="PLN"></option>
+          <option value="CZK"></option>
+          <option value="HUF"></option>
+          <option value="RON"></option>
+          <option value="BGN"></option>
+          <option value="HRK"></option>
+          <option value="BAM"></option>
+          <option value="RSD"></option>
+          <option value="MKD"></option>
+          <option value="ALL"></option>
+          <option value="JPY"></option>
+          <option value="CNY"></option>
+          <option value="INR"></option>
+          <option value="BRL"></option>
+          <option value="MXN"></option>
+          <option value="ZAR"></option>
+          <option value="TRY"></option>
+          <option value="EGP"></option>
+        </datalist>
+        <p class="section-description compact">Used for earnings and rates. Amounts are not converted when you change currency.</p>
+      </div>
+
+      <div class="setting-group">
         <label class="setting-label">Deduction model:</label>
         
         <div class="choice-option">
@@ -565,7 +601,7 @@
 
       <!-- Option A: Fixed -->
       <div id="polje-fiksni" class="setting-input-panel">
-        <label for="fiksni-iznos">Fixed monthly contributions (€):</label>
+        <label for="fiksni-iznos">Fixed monthly contributions (<span id="oznaka-valute-fiksni">EUR</span>):</label>
         <input type="number" id="fiksni-iznos" placeholder="e.g. 200">
       </div>
 
@@ -835,7 +871,7 @@
             <th class="analytics-month-heading">Month</th>
             <th>Translation (Title)</th>
             <th>Client / Publisher</th>
-            <th class="analytics-net-heading">Net Earnings (€)</th>
+            <th class="analytics-net-heading">Net Earnings (<span id="oznaka-valute-analitika">EUR</span>)</th>
             <th class="analytics-notes-heading">Notes</th>
           </tr>
         </thead>
@@ -844,7 +880,7 @@
         <tfoot>
           <tr>
             <td colspan="3">Total annual net earnings:</td>
-            <td id="analitika-ukupno-neto">€0.00</td>
+            <td id="analitika-ukupno-neto">EUR 0.00</td>
             <td></td>
           </tr>
         </tfoot>
