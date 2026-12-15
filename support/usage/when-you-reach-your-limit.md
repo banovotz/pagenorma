@@ -8,14 +8,14 @@ permalink: /support/usage/when-you-reach-your-limit/
 nav_order: 4
 tags: [limit, allowance, partial analysis, quota]
 applies_to: [pagenorma S]
-last_modified_at: '2026-10-20'
+last_modified_at: '2026-12-15'
 related: [/support/usage/monthly-allowance/, /support/analysis/choose-pages-to-analyse/, /support/usage/redeem-a-voucher/]
 ---
 
 ## What you may see
 
 - Before a run, if the pages you selected are more than your remaining budget, pagenorma refuses to start and suggests **Fit to allowance**.
-- During a run, if your free pages and tokens only cover part of the text, the analysis covers the first part and a notice says, for example, that only the first N of M standard pages were analysed because your allowance and tokens covered that many.
+- During a run, if your free pages and tokens only cover part of the text, the analysis covers the first part and a notice says, for example, that only the first N of M standard pages were analysed (1,800 characters with spaces) because your allowance and tokens covered that many.
 - For the glossary, a matching notice says the glossary covers only the first pages.
 - *Your glossary coverage allowance has been used up.* — you have no glossary pages left.
 - In the thesaurus: *Not enough tokens are left for the thesaurus.*

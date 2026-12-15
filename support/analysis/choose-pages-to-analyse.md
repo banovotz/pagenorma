@@ -8,7 +8,7 @@ permalink: /support/analysis/choose-pages-to-analyse/
 nav_order: 2
 tags: [pages, range, allowance, Fit to allowance]
 applies_to: [pagenorma S, pagenorma QS]
-last_modified_at: '2026-10-20'
+last_modified_at: '2026-12-15'
 related: [/support/analysis/run-an-analysis/, /support/projects/standard-pages-explained/, /support/usage/when-you-reach-your-limit/]
 ---
 
@@ -22,7 +22,7 @@ Type the pages in the **Pages to analyse** box the same way as when printing:
 22-56, 60-75, 78
 ```
 
-A single page is just its number, such as `78`. A page here means one standard page, which is 1800 characters with spaces.
+A single page is just its number, such as `78`. A page here means one analysis standard page (1,800 characters with spaces). This is the same for every project, even if the project bills by words or uses a different page standard.
 
 **Leave the box empty** to analyse the whole text, starting from page 1.
 

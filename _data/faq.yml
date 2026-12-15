@@ -69,9 +69,28 @@
     - id: standard-page
       question: What is a standard page?
       answer: |
-        One standard page is 1800 characters including spaces. Progress, earnings and AI usage are all counted in these pages.
+        A standard page is a fixed character count used to measure translation work. pagenorma supports two page standards per project: **1,800 characters with spaces** (default) and **1,500 characters without spaces**. You can also track a project by words instead of pages.
+
+        AI analysis and allowance pages always use the 1,800-characters-with-spaces standard, regardless of the project's billing unit or page standard.
       links:
-        - {title: "Standard pages explained", url: /support/projects/standard-pages-explained/}
+        - {title: "Standard pages and billing units", url: /support/projects/standard-pages-explained/}
+    - id: unit-of-work
+      question: Can I track and bill by words instead of pages?
+      answer: |
+        Yes. Each project can use **Standard pages** or **Words** as its billing unit. For page-based projects you can also choose the page standard (1,800 characters with spaces, or 1,500 characters without spaces). The source target, rate, daily target, pace and earnings follow the selected unit.
+
+        The billing unit and page standard are set per project, and you can set defaults for new projects in **Settings → Standard Page & Billing**.
+      links:
+        - {title: "Standard pages and billing units", url: /support/projects/standard-pages-explained/}
+        - {title: "Create a project", url: /support/projects/create-a-project/}
+    - id: currency
+      question: Can I use a currency other than euros?
+      answer: |
+        Yes. In **Settings → Currency**, enter a 3-letter currency code (for example USD, GBP, CHF). The selected currency is used for rates, project totals and earnings.
+
+        Changing the currency only changes how amounts are displayed. pagenorma does not convert numbers automatically, so update your rates and amounts yourself if you switch currencies.
+      links:
+        - {title: "Set up your deductions", url: /support/earnings/set-up-deductions/}
     - id: file-formats
       question: Which files can I use?
       answer: |
@@ -99,7 +118,7 @@
     - id: required-pace
       question: What does the red required pace mean?
       answer: |
-        If you set a daily target, the required pace turns red when the pages left divided by the days left is higher than that target, meaning you are behind your own plan. Only business days count unless you chose to work weekends.
+        If you set a daily target, the required pace turns red when the remaining work divided by the days left is higher than that target, meaning you are behind your own plan. The pace is shown in pages/day or words/day, depending on the project's billing unit. Only business days count unless you chose to work weekends.
       links:
         - {title: "Understand your project card", url: /support/projects/understand-your-project-card/}
     - id: google-docs-required

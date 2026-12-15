@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc">
+  <title id="title">Currencies and units of work in pagenorma</title>
+  <desc id="desc">A settings card showing currency selection and a project card showing billing by standard pages or words.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F5F0" />
+      <stop offset="100%" stop-color="#EFEAE2" />
+    </linearGradient>
+    <radialGradient id="glow" cx="20%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#E6F2F2" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#E6F2F2" stop-opacity="0" />
+    </radialGradient>
+    <filter id="shadow" x="-8%" y="-8%" width="116%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#2C302E" flood-opacity="0.14" />
+    </filter>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#005959" flood-opacity="0.10" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#paper)" />
+  <rect width="1200" height="675" fill="url(#glow)" />
+  <g opacity="0.55" stroke="#008080" stroke-width="1.5" fill="none">
+    <circle cx="1080" cy="110" r="64" stroke-dasharray="7 8" />
+    <circle cx="120" cy="590" r="78" stroke-dasharray="9 10" />
+    <path d="M 860 590 C 940 550, 1000 620, 1110 575" stroke-dasharray="4 8" />
+  </g>
+
+  <!-- Left card: Currency -->
+  <g filter="url(#shadow)">
+    <rect x="110" y="110" width="450" height="430" rx="18" fill="#FFFFFF" stroke="#E0DCD7" />
+  </g>
+  <path d="M 110 128 A 18 18 0 0 1 128 110 H 542 A 18 18 0 0 1 560 128 V 162 H 110 Z" fill="#FAF8F5" />
+  <line x1="110" y1="162" x2="560" y2="162" stroke="#E0DCD7" />
+  <circle cx="138" cy="136" r="5" fill="#E0DCD7" />
+  <circle cx="156" cy="136" r="5" fill="#E0DCD7" />
+  <circle cx="174" cy="136" r="5" fill="#E0DCD7" />
+  <text x="335" y="142" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5A625E">Settings</text>
+
+  <text x="150" y="210" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#008080" letter-spacing="1">CURRENCY</text>
+  <text x="150" y="242" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#2C302E">Choose how amounts are displayed.</text>
+
+  <g filter="url(#cardShadow)">
+    <rect x="150" y="270" width="370" height="62" rx="10" fill="#FFFFFF" stroke="#BFDCDC" />
+  </g>
+  <text x="175" y="296" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#6A726E">Currency</text>
+  <text x="175" y="318" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#2C302E">EUR</text>
+  <path d="M 485 296 l 8 8 8 -8" fill="none" stroke="#008080" stroke-width="2" stroke-linecap="round" />
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#5A625E">
+    <text x="150" y="372">Popular choices: USD · GBP · CHF · JPY</text>
+    <text x="150" y="398">Or type any 3-letter currency code.</text>
+  </g>
+
+  <rect x="150" y="430" width="330" height="56" rx="10" fill="#F2F8F7" stroke="#D7EAEA" />
+  <text x="175" y="454" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#6A726E">Rate per page</text>
+  <text x="175" y="474" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#005959">€12.50</text>
+  <text x="420" y="474" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#6A726E">display only</text>
+
+  <!-- Right card: Units -->
+  <g filter="url(#shadow)">
+    <rect x="620" y="110" width="470" height="430" rx="18" fill="#FFFFFF" stroke="#E0DCD7" />
+  </g>
+  <path d="M 620 128 A 18 18 0 0 1 638 110 H 1072 A 18 18 0 0 1 1090 128 V 162 H 620 Z" fill="#FAF8F5" />
+  <line x1="620" y1="162" x2="1090" y2="162" stroke="#E0DCD7" />
+  <circle cx="648" cy="136" r="5" fill="#E0DCD7" />
+  <circle cx="666" cy="136" r="5" fill="#E0DCD7" />
+  <circle cx="684" cy="136" r="5" fill="#E0DCD7" />
+  <text x="855" y="142" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5A625E">New Project</text>
+
+  <text x="660" y="210" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#008080" letter-spacing="1">UNIT OF WORK</text>
+  <text x="660" y="242" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#2C302E">Track and bill the way your contract defines work.</text>
+
+  <!-- Billing unit toggle -->
+  <text x="660" y="282" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#6A726E">Billing unit</text>
+  <rect x="660" y="294" width="390" height="44" rx="10" fill="#F7F5F2" stroke="#E0DCD7" />
+  <rect x="664" y="298" width="190" height="36" rx="8" fill="#FFFFFF" stroke="#008080" />
+  <text x="759" y="322" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#005959">Standard pages</text>
+  <text x="954" y="322" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#6A726E">Words</text>
+
+  <!-- Page standard -->
+  <text x="660" y="372" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#6A726E">Page standard</text>
+  <rect x="660" y="384" width="390" height="44" rx="10" fill="#FFFFFF" stroke="#D7EAEA" />
+  <text x="680" y="412" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#2C302E">1800 chars with spaces</text>
+  <path d="M 1015 401 l 8 8 8 -8" fill="none" stroke="#008080" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Result row -->
+  <rect x="660" y="452" width="390" height="56" rx="10" fill="#F2F8F7" stroke="#D7EAEA" />
+  <text x="680" y="476" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#6A726E">Source target</text>
+  <text x="680" y="498" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#005959">220 pages</text>
+  <text x="1028" y="498" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#6A726E">≈ 396,000 chars</text>
+
+  <!-- Footer note -->
+  <text x="600" y="610" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#5A625E">Set the currency once. Choose the unit per project.</text>
+</svg>

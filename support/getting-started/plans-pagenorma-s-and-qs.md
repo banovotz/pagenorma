@@ -8,7 +8,7 @@ permalink: /support/getting-started/plans-pagenorma-s-and-qs/
 nav_order: 2
 tags: [plans, pagenorma S, pagenorma QS, allowance]
 applies_to: [pagenorma S, pagenorma QS]
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-15'
 related: [/support/usage/monthly-allowance/, /support/connections/connect-hugging-face/, /support/usage/tokens-explained/]
 ---
 
@@ -24,8 +24,8 @@ pagenorma comes in two tiers. They share the same screens and project tools; wha
 | Project tracking, analytics, backups | Yes | Yes |
 | How AI is powered | Your own Hugging Face account or token | pagenorma's own AI connection |
 | Hugging Face connection needed | Yes | No |
-| Analysis pages | 5 free standard pages per month, then tokens | Unrestricted |
-| Glossary pages | 5 free standard pages per month, then tokens | Unrestricted |
+| Analysis pages | 5 free standard pages (1,800 chars with spaces) per month, then tokens | Unrestricted |
+| Glossary pages | 5 free standard pages (1,800 chars with spaces) per month, then tokens | Unrestricted |
 | Thesaurus searches | 100 free per month, then tokens | Unrestricted |
 
 Every account starts on pagenorma S.

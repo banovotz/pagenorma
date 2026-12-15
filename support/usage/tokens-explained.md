@@ -8,7 +8,7 @@ permalink: /support/usage/tokens-explained/
 nav_order: 2
 tags: [tokens, balance, pricing, allowance]
 applies_to: [pagenorma S]
-last_modified_at: '2026-10-20'
+last_modified_at: '2026-12-15'
 related: [/support/usage/monthly-allowance/, /support/usage/redeem-a-voucher/, /support/usage/when-you-reach-your-limit/]
 ---
 
@@ -16,10 +16,12 @@ Tokens extend your use of the AI features beyond the free monthly allowance on p
 
 ## What a token buys
 
+Analysis/quota pages are 1,800 characters with spaces.
+
 **1 token =**
 
 - **100** standard analysis pages, or
-- glossary for **10** 10 standard pages, or
+- glossary for **10** standard pages, or
 - **500** thesaurus searches.
 
 ## How tokens are spent

@@ -20,7 +20,7 @@ Translators juggle multiple books, rates, and deadlines. Knowing what you actual
 
 ### How it works
 
-1. **Set your rate per project.** Enter the rate for each translation (per page, word, or character) when you set up the project.
+1. **Set your rate per project.** Enter the rate for each translation (per page or word) when you set up the project.
 2. **Track progress as usual.** As you log your translation progress, pagenorma knows how much work you’ve delivered.
 3. **See earnings per project and per month.** The dashboard shows a clear breakdown of income for each project and a monthly total across all your work.
 4. **Plan with confidence.** Combine earnings with pacing to understand not just when you’ll finish, but what the month will look like financially.

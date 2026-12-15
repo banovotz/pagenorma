@@ -21,7 +21,7 @@ Book deadlines slip quietly. A few slow days turn into a stressful final week. p
 
 ### How it works
 
-1. **Set up your project.** Enter your start date, deadline, total volume (pages, words, or characters), and the days you plan to work. Weekends off? Just tell pagenorma.
+1. **Set up your project.** Enter your start date, deadline, total volume (pages or words), and the days you plan to work. Weekends off? Just tell pagenorma.
 2. **Log your progress as you translate.** Update your progress from your working document. pagenorma compares what you planned with what you actually delivered.
 3. **See the pace you really need.** The dashboard shows your *Planned Daily Pace* alongside your *Required Daily Pace* — the number that tells you what it takes to finish on time from today.
 4. **Adjust before it’s urgent.** When you fall behind, the required pace rises immediately. You get an early warning while there is still room to catch up calmly.
