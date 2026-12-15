@@ -350,6 +350,11 @@ h1 .brand-logo[hidden] {
   padding: 8px;
 }
 
+#postavka-valuta {
+  width: min(100%, 200px);
+  padding: 8px;
+}
+
 .section-actions {
   margin-top: 12px;
 }
