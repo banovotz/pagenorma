@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pagenorma-v56';
+const CACHE_NAME = 'pagenorma-v57';
 const  ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -10,6 +10,7 @@ const  ASSETS_TO_CACHE = [
   './src/app.js',
  './src/core/db.js',
  './src/core/router.js',
+ './src/core/analytics.js',
  './src/core/state.js',
  './src/core/statusText.js',
  './src/core/theme.js',
