@@ -52,7 +52,7 @@ features_list:
     url: "/features/translation-notes/"
     description: "Capture terminology decisions, style choices, and context as you work. Keep <strong>all your translation notes attached to the project</strong> so nothing gets lost in scattered documents."
     badge: "Notes"
-    image: "/assets/images/mockup5.webp"
+    image: "/assets/images/mockup9.webp"
 
   - id: "export-comments"
     title: "Export Comments to Word or Google Docs"
