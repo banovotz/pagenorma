@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pagenorma-v57';
+const CACHE_NAME = 'pagenorma-v58';
 const  ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -61,7 +61,9 @@ const  ASSETS_TO_CACHE = [
  './src/components/modal.js',
  './src/components/toast.js',
  './src/services/concordanceService.js',
-'./src/services/llmProvider.js'
+'./src/services/llmProvider.js',
+'./src/services/llm/core.js',
+'./src/services/llm/openaiCompatible.js'
 
 
 ];
