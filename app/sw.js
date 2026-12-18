@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pagenorma-v60';
+const CACHE_NAME = 'pagenorma-v61';
 const  ASSETS_TO_CACHE = [
   './',
   './index.html',
