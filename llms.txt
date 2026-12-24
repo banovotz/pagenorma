@@ -10,7 +10,7 @@ Key facts:
 - Local-first data: projects, source/translation text, glossary data, and concordance indexes are stored in the browser (IndexedDB/local storage), not on a pagenorma manuscript-content server.
 - AI features are optional and user-initiated. When used, only the text needed for the selected feature/pages is sent to the AI provider (Hugging Face on pagenorma S; Gemini through pagenorma's server on pagenorma QS). AI comments appear in a separate column and do not rewrite the translation.
 - Standard page: 1 standard page = 1,800 characters including spaces (used for progress, earnings, and AI usage).
-- Plans: pagenorma S is free with a monthly allowance (5 analysis pages, 5 glossary pages, 100 thesaurus searches). pagenorma QS has no monthly limits. Buying extra tokens is not available yet.
+- Plans: pagenorma S is free with a monthly allowance (5 analysis pages, 5 glossary pages, 100 thesaurus searches) and optional credit packs (10 credits / €9, 20 / €16, 100 / €49; 1 credit = 100 analysis pages, 10 glossary pages or 500 thesaurus searches; credits never expire). pagenorma QS is €9/month or €90/year with AI analysis, glossary generation and thesaurus included up to fair-use limits of 1,200 analysis pages, 400 glossary pages and 1,200 thesaurus lookups per rolling 30 days. Credit packs and QS subscriptions are purchased through Stripe in the app.
 - Account: not required for projects, dashboard, pacing, earnings tracking, or backups. A verified account is required for AI analysis, glossary, and thesaurus.
 
 ## Main pages
@@ -18,7 +18,7 @@ Key facts:
 - [Home](https://pagenorma.eu/): Overview of pagenorma, how it works, feature highlights, comparison, founder story, and FAQ.
 - [About](https://pagenorma.eu/about/): Why pagenorma was built, what makes it different (dynamic pacing, earnings insights, QA/consistency), and local-first/privacy stance.
 - [Features](https://pagenorma.eu/features/): Index of all product features.
-- [FAQ](https://pagenorma.eu/faq/): Answers about plans, accounts, projects/progress, AI analysis, allowance/tokens/vouchers, and data/privacy.
+- [FAQ](https://pagenorma.eu/faq/): Answers about plans, accounts, projects/progress, AI analysis, allowance/credits/vouchers, and data/privacy.
 - [Support](https://pagenorma.eu/support/): Help articles organized by category.
 - [Blog](https://pagenorma.eu/blog/): Product updates and workflow notes.
 - [Contact](https://pagenorma.eu/contact/): Contact form for questions, feedback, or support.
@@ -50,7 +50,7 @@ Key facts:
 - [Connections](https://pagenorma.eu/support/): Google Docs, local document files, and Hugging Face.
 - [AI Translation Analysis](https://pagenorma.eu/support/): Run analysis, choose pages, read side-by-side view with AI commentary, translator's notes.
 - [Glossary & Thesaurus](https://pagenorma.eu/support/): Project glossary, quality assessments, thesaurus (14 languages).
-- [Allowance, Tokens & Vouchers](https://pagenorma.eu/support/): Monthly allowance, tokens, vouchers, limits.
+- [Allowance, Credits & Vouchers](https://pagenorma.eu/support/): Monthly allowance, credits, credit packs, QS subscription, vouchers, limits.
 - [Your Data, Backup & Privacy](https://pagenorma.eu/support/): Where data is stored, backup/restore (JSON export/import), privacy and AI processing.
 - [Troubleshooting](https://pagenorma.eu/support/): Common problems and error messages.
 

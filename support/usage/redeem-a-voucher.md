@@ -1,18 +1,18 @@
 ---
 layout: support-article
 title: Redeem a voucher
-description: Add tokens to your balance with a voucher code, and what each error message means.
-category: Allowance, Tokens & Vouchers
+description: Add credits to your balance with a voucher code, and what each error message means.
+category: Allowance, Credits & Vouchers
 category_slug: usage
 permalink: /support/usage/redeem-a-voucher/
 nav_order: 3
-tags: [voucher, code, tokens, redeem]
+tags: [voucher, code, credits, redeem]
 applies_to: [pagenorma S]
-last_modified_at: '2026-10-20'
-related: [/support/usage/tokens-explained/, /support/account/verify-your-email/, /support/account/your-profile-page/]
+last_modified_at: '2026-12-24'
+related: [/support/usage/credits-explained/, /support/account/verify-your-email/, /support/account/your-profile-page/]
 ---
 
-A voucher code gives you free tokens.
+A voucher code gives you free credits.
 
 ## Where to redeem
 
@@ -23,10 +23,10 @@ A voucher code gives you free tokens.
 
 **On the Profile page**
 
-1. Open **Profile** and find **Voucher code** under **Analysis tokens**.
+1. Open **Profile** and find **Voucher code** under **Credits and pagenorma QS**.
 2. Enter the code and click **Redeem voucher**.
 
-On success you will see *Voucher redeemed. 10 token(s) added to your balance.* (the number depends on the voucher).
+On success you will see *Voucher redeemed. 10 credit(s) added to your balance.* (the number depends on the voucher).
 
 ## Rules
 

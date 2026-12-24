@@ -25,7 +25,7 @@ pagenorma does not keep your projects on a server. Most of your work lives in yo
 ## Stored in your pagenorma account
 
 - Your email address and sign-in methods.
-- Your token balance and your monthly usage.
+- Your credit balance, subscription status and your monthly usage.
 - Your marketing and consent choices.
 
 ## Not stored by pagenorma
@@ -37,6 +37,6 @@ Your Google access token is kept only for the current browser session. Your Goog
 - **A different browser or device starts empty.** To move your work, use [backup and restore]({% link support/data/back-up-and-restore.md %}).
 - **Clearing site data removes your projects.** pagenorma asks your browser to keep its storage safe from automatic clean-up, but a browser can still refuse, or lose data if you clear it yourself.
 - **Private or incognito windows** do not keep data after they close.
-- Your allowance and tokens belong to your account, so they follow you to any device.
+- Your allowance and credits belong to your account, so they follow you to any device.
 
 Make a [backup]({% link support/data/back-up-and-restore.md %}) regularly, especially before clearing your browser or changing devices.

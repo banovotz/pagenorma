@@ -45,7 +45,7 @@ Messages for analysis, Hugging Face and Google are covered in their own articles
 |---|---|
 | *Enter a search term.* | Type a word first. |
 | *Sign in with a verified account to use the thesaurus.* | Sign in and verify your email. |
-| *Not enough tokens are left for the thesaurus…* | See [When you reach your limit]({% link support/usage/when-you-reach-your-limit.md %}). |
+| *Not enough credits are left for the thesaurus…* | Buy credits or redeem a voucher. See [When you reach your limit]({% link support/usage/when-you-reach-your-limit.md %}). |
 | *Search failed. Please try again.* | Try again in a moment. |
 
 ## Backup

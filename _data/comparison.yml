@@ -58,7 +58,7 @@ rows:
   - feature: "Pricing"
     cat_tools: "Licence or subscription"
     spreadsheets: "Free or low cost"
-    our_app: "Free tier with monthly AI allowance; unrestricted QS tier"
+    our_app: "Free tier with monthly AI allowance and credit packs; QS subscription with fair-use limits"
 
   - feature: "Data Ownership & Privacy"
     cat_tools: "Often cloud-based or licence-bound"

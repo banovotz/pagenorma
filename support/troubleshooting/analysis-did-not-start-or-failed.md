@@ -18,7 +18,7 @@ Work through this checklist from the top.
 
 - Are you signed in with a [verified email]({% link support/account/verify-your-email.md %})?
 - On pagenorma S, is Hugging Face [connected]({% link support/connections/connect-hugging-face.md %})?
-- Do you have allowance or tokens left? See [Monthly allowance]({% link support/usage/monthly-allowance.md %}).
+- Do you have allowance or credits left? See [Monthly allowance]({% link support/usage/monthly-allowance.md %}) and [Credits explained]({% link support/usage/credits-explained.md %}).
 
 ## 2. The project has text
 

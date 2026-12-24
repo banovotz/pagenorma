@@ -37,7 +37,7 @@ The app files are cached on your device, so pagenorma can open without a connect
 
 Some things always need the internet:
 
-- signing in, your token balance and voucher redemption
+- signing in, your credit balance, voucher redemption and credit or QS purchases
 - picking or refreshing a Google Doc
 - AI analysis, the glossary and the thesaurus
 - some helper libraries the app loads when you read ePub and PDF files

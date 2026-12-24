@@ -189,7 +189,37 @@
             "priceCurrency": "EUR",
             "availability": "https://schema.org/InStock",
             "url": {{ "/support/getting-started/plans-pagenorma-s-and-qs/" | absolute_url | jsonify }},
-            "description": "Free plan with project tracking and a monthly AI allowance."
+            "description": "Free plan with project tracking and a monthly AI allowance, with optional credit packs."
+          },
+          {
+            "@type": "Offer",
+            "name": "10 pagenorma credits",
+            "sku": "PAGENORMA-CREDITS-10",
+            "price": "9",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": {{ "/app/#profile" | absolute_url | jsonify }},
+            "description": "One-time pack of 10 credits; 1 credit covers 100 analysis pages, 10 glossary pages or 500 thesaurus searches. Credits never expire."
+          },
+          {
+            "@type": "Offer",
+            "name": "20 pagenorma credits",
+            "sku": "PAGENORMA-CREDITS-20",
+            "price": "16",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": {{ "/app/#profile" | absolute_url | jsonify }},
+            "description": "One-time pack of 20 credits (save 11%); 1 credit covers 100 analysis pages, 10 glossary pages or 500 thesaurus searches. Credits never expire."
+          },
+          {
+            "@type": "Offer",
+            "name": "100 pagenorma credits",
+            "sku": "PAGENORMA-CREDITS-100",
+            "price": "49",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": {{ "/app/#profile" | absolute_url | jsonify }},
+            "description": "One-time pack of 100 credits (save 46%); 1 credit covers 100 analysis pages, 10 glossary pages or 500 thesaurus searches. Credits never expire."
           },
           {
             "@type": "Offer",
@@ -197,9 +227,9 @@
             "sku": "PAGENORMA-QS-MONTHLY",
             "price": "9",
             "priceCurrency": "EUR",
-            "availability": "https://schema.org/PreOrder",
-            "url": {{ "/contact/" | absolute_url | jsonify }},
-            "description": "QS plan under development. Unlimited AI analysis, glossary and thesaurus. No Hugging Face token needed.",
+            "availability": "https://schema.org/InStock",
+            "url": {{ "/support/getting-started/plans-pagenorma-s-and-qs/" | absolute_url | jsonify }},
+            "description": "AI analysis, glossary generation and thesaurus with fair-use limits: 1,200 analysis pages, 400 glossary pages and 1,200 thesaurus lookups per rolling 30 days. No Hugging Face token needed.",
             "priceSpecification": {
               "@type": "UnitPriceSpecification",
               "price": "9",
@@ -214,9 +244,9 @@
             "sku": "PAGENORMA-QS-YEARLY",
             "price": "90",
             "priceCurrency": "EUR",
-            "availability": "https://schema.org/PreOrder",
-            "url": {{ "/contact/" | absolute_url | jsonify }},
-            "description": "QS plan under development. Unlimited AI analysis, glossary and thesaurus. No Hugging Face token needed.",
+            "availability": "https://schema.org/InStock",
+            "url": {{ "/support/getting-started/plans-pagenorma-s-and-qs/" | absolute_url | jsonify }},
+            "description": "AI analysis, glossary generation and thesaurus with fair-use limits: 1,200 analysis pages, 400 glossary pages and 1,200 thesaurus lookups per rolling 30 days. No Hugging Face token needed.",
             "priceSpecification": {
               "@type": "UnitPriceSpecification",
               "price": "90",

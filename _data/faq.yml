@@ -13,13 +13,13 @@
     - id: is-it-free
       question: Is pagenorma free?
       answer: |
-        Every account starts on **pagenorma S**, which is free. It includes a monthly allowance of AI use: 5 QA analysis pages, 5 glossary pages and 100 thesaurus searches. **pagenorma QS** is under development and is planned at **€9/month or €90/year** with no monthly AI limits. Buying extra tokens is not available yet.
+        Every account starts on **pagenorma S**, which is free. It includes a monthly allowance of AI use: 5 QA analysis pages, 5 glossary pages and 100 thesaurus searches. You can buy extra **credits** (10 for €9, 20 for €16 or 100 for €49) or subscribe to **pagenorma QS** for **€9/month or €90/year** (save 17%). QS includes AI analysis, glossary generation and thesaurus with fair-use limits: 1,200 analysis pages, 400 glossary pages and 1,200 thesaurus lookups per rolling 30 days.
       links:
         - {title: "pagenorma S and pagenorma QS", url: /support/getting-started/plans-pagenorma-s-and-qs/}
     - id: s-vs-qs
       question: What is the difference between pagenorma S and QS?
       answer: |
-        On S, the AI features run through your own Hugging Face account or token and are limited by your monthly allowance. On QS, they run through pagenorma's own AI connection, so you need no Hugging Face token and have no limits. QS is under development and planned at €9/month or €90/year. The logo at the top of the Dashboard shows which one you are using.
+        On S, the AI features run through your own Hugging Face account or token and are covered by your monthly allowance, then by purchased credits. On QS, they run through pagenorma's own AI connection, so you need no Hugging Face token; QS costs €9/month or €90/year and includes 1,200 analysis pages, 400 glossary pages and 1,200 thesaurus lookups per rolling 30 days. The logo at the top of the Dashboard shows which one you are using.
       links:
         - {title: "pagenorma S and pagenorma QS", url: /support/getting-started/plans-pagenorma-s-and-qs/}
     - id: need-account
@@ -47,7 +47,7 @@
     - id: same-account
       question: Do Google, Hugging Face and email sign-in open the same account?
       answer: |
-        Yes. All sign-in methods open the same account, with the same token balance and allowance.
+        Yes. All sign-in methods open the same account, with the same credit balance and allowance.
       links:
         - {title: "Sign-in methods", url: /support/account/sign-in-methods/}
     - id: forgot-password
@@ -59,7 +59,7 @@
     - id: delete-account
       question: If I delete my account, are my projects deleted too?
       answer: |
-        No. Projects are stored in your browser, not in your account. Deleting the account removes your profile, token balance and token history, and it cannot be undone. This month's usage counters are kept until the month ends so the free allowance cannot be reset.
+        No. Projects are stored in your browser, not in your account. Deleting the account removes your profile, credit balance and credit history, and it cannot be undone. This month's usage counters are kept until the month ends so the free allowance cannot be reset.
       links:
         - {title: "Delete your account", url: /support/account/delete-your-account/}
 
@@ -173,7 +173,7 @@
         - {title: "Use the thesaurus", url: /support/terminology/use-the-thesaurus/}
 
 - slug: allowance
-  title: Allowance, tokens & vouchers
+  title: Allowance, credits & vouchers
   items:
     - id: free-allowance
       question: How much can I use for free each month?
@@ -187,18 +187,19 @@
         On the first day of each month, using UTC. The Dashboard card shows the exact date.
       links:
         - {title: "Your monthly allowance", url: /support/usage/monthly-allowance/}
-    - id: token-value
-      question: What is a token worth?
+    - id: credit-value
+      question: What is a credit worth?
       answer: |
-        One token covers 100 analysis pages, or 10 glossary pages, or 500 thesaurus searches. Your free allowance is used first, and tokens never expire.
+        One credit covers 100 analysis pages, or 10 glossary pages, or 500 thesaurus searches. Your free allowance is used first, and credits never expire.
       links:
-        - {title: "Tokens explained", url: /support/usage/tokens-explained/}
-    - id: buy-tokens
-      question: Can I buy tokens?
+        - {title: "Credits explained", url: /support/usage/credits-explained/}
+    - id: buy-credits
+      question: Can I buy credits?
       answer: |
-        Not yet. A **Buy tokens** panel with preview prices is shown as *Coming soon*. For now you can get tokens by redeeming a voucher.
+        Yes. Open **Buy** on the Dashboard allowance card or go to **Profile**, where you can buy credit packs securely through Stripe: **10 credits for €9**, **20 for €16** (save 11%) or **100 for €49** (save 46%). You can also subscribe to pagenorma QS there. Voucher codes still add free credits.
       links:
-        - {title: "Tokens explained", url: /support/usage/tokens-explained/}
+        - {title: "Credits explained", url: /support/usage/credits-explained/}
+        - {title: "pagenorma S and pagenorma QS", url: /support/getting-started/plans-pagenorma-s-and-qs/}
     - id: voucher
       question: How do I use a voucher?
       answer: |
@@ -208,7 +209,7 @@
     - id: run-out
       question: What happens if I run out mid-analysis?
       answer: |
-        The analysis covers the first pages you could afford, a notice says so, and the partial result is saved. You can analyse the rest after the reset, with tokens or on QS.
+        The analysis covers the first pages you could afford, a notice says so, and the partial result is saved. You can analyse the rest after the reset, with credits or on QS.
       links:
         - {title: "When you reach your limit", url: /support/usage/when-you-reach-your-limit/}
 
@@ -218,7 +219,7 @@
     - id: where-stored
       question: Where are my projects stored?
       answer: |
-        In your own browser, on your device, not on a server. Your account (email, token balance, usage) is kept by pagenorma. A different browser or device starts with no projects.
+        In your own browser, on your device, not on a server. Your account (email, credit balance, usage) is kept by pagenorma. A different browser or device starts with no projects.
       links:
         - {title: "Where your data is stored", url: /support/data/where-your-data-is-stored/}
     - id: text-sent

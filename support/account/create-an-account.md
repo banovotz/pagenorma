@@ -12,7 +12,7 @@ last_modified_at: '2026-10-20'
 related: [/support/account/verify-your-email/, /support/account/sign-in-methods/, /support/getting-started/plans-pagenorma-s-and-qs/]
 ---
 
-You do not need an account to track projects, but you need one for the AI features (analysis, glossary and thesaurus), for your monthly allowance and for tokens.
+You do not need an account to track projects, but you need one for the AI features (analysis, glossary and thesaurus), for your monthly allowance, for credits and for a pagenorma QS subscription.
 
 ## Register with email and password
 

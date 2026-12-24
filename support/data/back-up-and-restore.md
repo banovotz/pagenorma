@@ -53,6 +53,6 @@ A backup contains the full text of your books and translations. Store it as care
 ## Move to a new device
 
 1. Export a backup on the old device.
-2. Open pagenorma on the new device and sign in. Your allowance and tokens follow your account.
+2. Open pagenorma on the new device and sign in. Your allowance and credits follow your account.
 3. Import the backup.
 4. Re-enter your deduction settings and reconnect Hugging Face if you use it.

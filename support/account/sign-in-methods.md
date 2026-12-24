@@ -18,7 +18,7 @@ You can sign in to pagenorma in three ways:
 - **Hugging Face** — click **Continue with Hugging Face**.
 - **Email and password** — enter your email and password and click **Sign in**.
 
-They all open the same account. Your token balance and allowance are shared, whichever method you use.
+They all open the same account. Your credit balance, subscription and allowance are shared, whichever method you use.
 
 ## See which methods are connected
 

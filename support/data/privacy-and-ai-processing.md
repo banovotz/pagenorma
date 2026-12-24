@@ -27,7 +27,7 @@ pagenorma uses a narrow Google permission. It can read only the Google Docs you 
 
 ## Your account
 
-Your account stores your email, sign-in methods, token balance, usage and consent choices. Your usage and allowance are managed on pagenorma's servers, and they cannot be changed from the browser.
+Your account stores your email, sign-in methods, credit balance, subscription status, usage and consent choices. Your usage, allowance and credits are managed on pagenorma's servers, and they cannot be changed from the browser.
 
 ## Marketing
 

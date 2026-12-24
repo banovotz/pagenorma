@@ -1256,6 +1256,10 @@ body {
   font-weight: 700;
 }
 
+.access-plan-cta {
+  margin-top: 1.25rem;
+}
+
 .access-note {
   max-width: 800px;
   margin: 1.5rem auto 0;

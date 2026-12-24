@@ -2,14 +2,14 @@
 layout: support-article
 title: Your monthly allowance (pagenorma S)
 description: How many free analysis pages, glossary pages and thesaurus searches you get each month, how they are counted and when they reset.
-category: Allowance, Tokens & Vouchers
+category: Allowance, Credits & Vouchers
 category_slug: usage
 permalink: /support/usage/monthly-allowance/
 nav_order: 1
 tags: [allowance, free, pages, reset, limits]
 applies_to: [pagenorma S]
-last_modified_at: '2026-12-15'
-related: [/support/usage/tokens-explained/, /support/usage/when-you-reach-your-limit/, /support/projects/standard-pages-explained/]
+last_modified_at: '2026-12-24'
+related: [/support/usage/credits-explained/, /support/usage/when-you-reach-your-limit/, /support/projects/standard-pages-explained/]
 ---
 
 On pagenorma S you get a free allowance of AI use every month.
@@ -41,4 +41,4 @@ The **AI analysis allowance** card at the top of the Dashboard shows three count
 
 ## Need more?
 
-Your free allowance is always used first, then your [tokens]({% link support/usage/tokens-explained.md %}). pagenorma QS has no monthly limits.
+Your free allowance is always used first, then your [credits]({% link support/usage/credits-explained.md %}). You can [buy credit packs]({% link support/usage/credits-explained.md %}) in the app, or subscribe to pagenorma QS, which includes 1,200 analysis pages, 400 glossary pages and 1,200 thesaurus lookups per rolling 30 days.

@@ -366,6 +366,9 @@ description: pagenorma is a browser-based workspace for literary translation man
           {% if plan.link_title and plan.link_url %}
             <a class="step-link" href="{{ plan.link_url | relative_url }}">{{ plan.link_title }} →</a>
           {% endif %}
+          {% if plan.button_title and plan.button_url %}
+            <a class="btn-primary access-plan-cta" href="{{ plan.button_url | relative_url }}">{{ plan.button_title }}</a>
+          {% endif %}
         </div>
       {% endfor %}
     </div>

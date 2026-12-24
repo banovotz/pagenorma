@@ -35,8 +35,8 @@
   icon: 📖
   order: 7
 - slug: usage
-  title: Allowance, Tokens & Vouchers
-  description: Understand the monthly allowance, tokens and vouchers.
+  title: Allowance, Credits & Vouchers
+  description: Understand the monthly allowance, credits, purchases and vouchers.
   icon: 🎟️
   order: 8
 - slug: data

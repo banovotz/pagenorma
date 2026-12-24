@@ -5,7 +5,7 @@ description: The terms that apply when you use pagenorma, covering accounts, sub
 permalink: /tos/
 parent_title: pagenorma
 parent_url: /
-last_modified_at: '2026-09-24'
+last_modified_at: '2026-12-24'
 related: [/faq/, /support/, /contact/]
 ---
 
@@ -22,7 +22,7 @@ By accessing or using the Service, you agree to be bound by these Terms. If you 
 * Financial analytics, fee calculations, and deduction tracking for sole proprietorships and freelance contracts.
 * Source-to-target text analysis, terminology glossaries, concordance lookup, synonym discovery, and AI-assisted stylistic reviews.
 * Cross-platform operation supporting all Latin-script language pairs.
-* pagenorma is temporarily offered free of charge without functional limitations. We reserve the right to introduce tiered service plans. Core functionality will remain accessible under a free tier, while enhanced features may require an active pagenorma QS subscription.
+* Core project tools are accessible under a free tier (**pagenorma S**) with a monthly AI allowance. Additional AI use is available through one-time credit packs or an active **pagenorma QS** subscription, as described in Section 3.
 
 ---
 
@@ -36,8 +36,28 @@ To use certain features of the Service, you may be required to authenticate usin
 
 ---
 
-## 3. Subscriptions, Promotions, and Payments
-pagenorma is temporarily offered free of charge without functional limitations. We reserve the right to introduce tiered service plans. Core functionality will remain accessible under a free tier, while enhanced features may require an active pagenorma QS subscription.
+## 3. Subscriptions, Credit Packs, and Payments
+
+pagenorma is free to start on **pagenorma S**, with a monthly AI allowance. You can extend your AI use by buying **credit packs** (10 credits for €9, 20 credits for €16, or 100 credits for €49) or by subscribing to **pagenorma QS** (€9 per month or €90 per year). Credits are added to your account after payment, never expire while your account exists, and are used only after your free monthly allowance. pagenorma QS includes AI analysis, glossary generation, and thesaurus use with fair-use limits: 1,200 analysis pages, 400 glossary pages, and 1,200 thesaurus lookups per rolling 30 days.
+
+Payments are processed securely by **Stripe**. We do not store your payment card details. QS subscriptions renew automatically at the end of each billing period unless cancelled. You can cancel a subscription or update your payment method at any time from **Profile → Manage subscription**, which opens Stripe's billing portal. Cancellation takes effect at the end of the current paid period; your QS access continues until then.
+
+### Right of withdrawal and refunds
+
+If you are a consumer in the EU/EEA, you have the right to withdraw from a purchase within **14 days of the initial purchase**, without giving a reason:
+
+- **Credit packs:** if you have not used any credits from the pack, we refund the full price. If you have already used part of the pack, we refund the price of the unused credits, calculated at the pack's per-credit price.
+- **pagenorma QS:** if you have not used QS AI features during those 14 days, we refund the full subscription price. If you have used QS features, we refund the portion of the current billing period that remains unused (prorated by day).
+
+To request a withdrawal or refund, email **pagenorma@pagenorma.eu** within the 14-day period with your account email and your Stripe receipt or invoice number. Approved refunds are returned to the original payment method through Stripe, in EUR, usually within 10 business days (your bank may take additional time to post the credit).
+
+After the 14-day withdrawal period, purchases are non-refundable:
+
+- Cancelling QS stops future renewals but does not refund the remainder of the current billing period.
+- Unused credits cannot be exchanged for cash and are lost if you delete your account.
+- If a QS renewal payment fails, your subscription is marked as having a payment overdue; update your payment method in the billing portal to restore access.
+
+Nothing in this section limits any mandatory consumer rights or refund obligations that apply to you under applicable law.
 
 ## 4. User Data and Cloud Synchronization
 

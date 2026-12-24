@@ -1,6 +1,6 @@
 section_id: "access"
-heading: "Start free. Upgrade only if you want unlimited AI."
-subheading: "No credit card and no long-form contract — projects work without signing in."
+heading: "Start free. Add credits or upgrade when you need more AI."
+subheading: "No credit card to start and no long-form contract — projects work without signing in."
 
 plans:
   - name: "pagenorma S"
@@ -10,18 +10,18 @@ plans:
       - "5 AI analysis pages per month"
       - "5 glossary pages and 100 thesaurus searches per month"
       - "AI features run through your own Hugging Face account"
+      - "Buy credit packs as you need them: 10 for €9, 20 for €16 or 100 for €49 (credits never expire)"
     link_title: "See what S includes"
     link_url: "/support/getting-started/plans-pagenorma-s-and-qs/"
 
   - name: "pagenorma QS"
-    price: "€9 / month or €90 / year"
-    badge: "Under development"
+    price: "€9 / month or €90 / year (save 17%)"
     points:
-      - "Unlimited AI analysis, glossary and thesaurus"
-      - "No Hugging Face token needed"
+      - "AI analysis, glossary generation and thesaurus with fair-use limits: 1,200 analysis pages, 400 glossary pages and 1,200 thesaurus lookups per rolling 30 days"
+      - "No Hugging Face token needed — AI runs through pagenorma's own connection"
       - "The same local-first projects and backups"
-      - "QS is currently under development"
-    link_title: "Ask about QS access"
-    link_url: "/contact/"
+      - "Monthly or yearly billing through Stripe; manage or cancel anytime in the billing portal"
+    button_title: "Buy pagenorma QS"
+    button_url: "/app/#profile"
 
-note: "Only the pages you choose to analyse are sent to the AI provider; everything else stays in your browser."
+note: "Only the pages you choose to analyse are sent to the AI provider; credit packs and QS subscriptions are purchased securely through Stripe in the app."

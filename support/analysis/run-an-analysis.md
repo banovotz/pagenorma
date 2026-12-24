@@ -19,7 +19,7 @@ An analysis compares your translation with the source, paragraph by paragraph, a
 - The project needs its source text and its translation text. Fetch them when you [create the project]({% link support/projects/create-a-project.md %}), or use [Refresh Translation]({% link support/projects/refresh-translation.md %}).
 - You must be signed in with a [verified email address]({% link support/account/verify-your-email.md %}).
 - On pagenorma S, [connect Hugging Face]({% link support/connections/connect-hugging-face.md %}).
-- You need allowance or tokens left. See [Monthly allowance]({% link support/usage/monthly-allowance.md %}).
+- You need allowance or credits left. See [Monthly allowance]({% link support/usage/monthly-allowance.md %}) and [Credits explained]({% link support/usage/credits-explained.md %}).
 
 ## Steps
 
