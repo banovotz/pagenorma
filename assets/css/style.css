@@ -33,6 +33,10 @@
   --color-primary-dark: #005959;
   --color-primary-light: #e6f2f2;
   --color-accent: #4dd0e1;
+
+  --color-cta: #b84334;             /* Terracotta red — complement to teal */
+  --color-cta-dark: #9e3222;
+  --color-cta-light: #f7e9e6;
   
   --color-bg-paper: #fcfbf9;        /* Warm paper tint */
   --color-bg-card: #ffffff;
@@ -246,10 +250,10 @@ body {
   font-family: var(--font-serif);
 }
 
-.hero-section .btn-primary:hover {
-  background: var(--color-primary-dark) !important;
+.hero-section .btn-primary.js-demo-cta:hover {
+  background: var(--color-cta-dark);
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(0, 128, 128, 0.3);
+  box-shadow: 0 8px 20px rgba(184, 67, 52, 0.3);
 }
 
 /* ==========================================================================
@@ -612,6 +616,31 @@ body {
   background: rgba(255, 255, 255, 0.12);
   border-color: #ffffff;
   transform: translateY(-1px);
+}
+
+/* Demo and purchase CTAs use a warm terracotta accent for contrast with teal. */
+.js-demo-cta.btn-primary,
+.js-demo-cta.btn-nav,
+.js-demo-cta.btn-cta,
+.access-plan-cta {
+  background: var(--color-cta);
+  color: #ffffff;
+}
+
+.js-demo-cta.btn-primary:hover,
+.js-demo-cta.btn-nav:hover,
+.js-demo-cta.btn-cta:hover,
+.access-plan-cta:hover {
+  background: var(--color-cta-dark);
+  color: #ffffff;
+}
+
+.js-demo-cta.btn-primary:focus-visible,
+.js-demo-cta.btn-nav:focus-visible,
+.js-demo-cta.btn-cta:focus-visible,
+.access-plan-cta:focus-visible {
+  outline: 3px solid var(--color-cta-dark);
+  outline-offset: 3px;
 }
 
 .hero-note {
