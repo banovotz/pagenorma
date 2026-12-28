@@ -1,4 +1,5 @@
-const CACHE_NAME = 'pagenorma-v65';
+// Bumped after adding the fixed launch base price below product prices.
+const CACHE_NAME = 'pagenorma-v86';
 const  ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -20,6 +21,7 @@ const  ASSETS_TO_CACHE = [
  './src/features/work-mode/workModeWizard.js',
  './src/features/interlinear/interlinear.ui.js',
  './src/features/interlinear/interlinear.js',
+ './src/features/interlinear/analysisJobs.js',
  './src/features/analytics/analysisWorkspace.js',
  './src/features/notes/notes.js',
  './src/features/notes/notes.ui.js',

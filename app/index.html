@@ -833,9 +833,9 @@
         <p id="profile-verification-status" role="status"></p>
       </div>
       <section class="settings-card">
-        <h3>Analysis tokens</h3>
-        <p>Token balance: <strong data-token-balance>0 tokens (0 pages)</strong></p>
-        <p class="text-muted">1 token covers 100 standard analysis pages. Your free monthly allowance is always used first.</p>
+        <h3>Credits and pagenorma QS</h3>
+        <p>Credit balance: <strong data-token-balance>0 credits (0 pages)</strong></p>
+        <p class="text-muted">1 credit covers 100 standard analysis pages. Your free monthly allowance is always used first. pagenorma QS includes AI analysis, glossary generation and thesaurus lookups with fair-use limits: 1,200 analysis pages, 400 glossary pages and 1,200 thesaurus lookups per rolling 30 days.</p>
         <form id="profile-voucher-form">
           <label for="profile-voucher-code">Voucher code</label>
           <input
@@ -849,6 +849,12 @@
           <button type="submit" class="btn-secondary">Redeem voucher</button>
         </form>
         <p id="profile-voucher-status" class="form-status" role="status"></p>
+        <div id="profile-buy-panel" class="profile-buy-panel"></div>
+        <p id="qs-subscription-status" class="form-status" role="status" hidden></p>
+        <div class="token-pack-actions">
+          <button type="button" id="btn-manage-billing" class="btn-secondary">Manage subscription</button>
+        </div>
+        <p id="billing-status" class="form-status" role="status"></p>
       </section>
       <section class="settings-card">
         <h3>Marketing preferences</h3>
@@ -866,6 +872,20 @@
         <button type="button" id="profile-signout" class="btn-secondary">Sign out</button>
         <button type="button" id="profile-delete-account" class="btn-danger">Delete account</button>
       </div>
+    </div>
+  </section>
+
+  <section id="page-checkout" class="page-section hidden">
+    <div id="checkout-page" class="page-content">
+      <p class="page-intro"><a href="#profile" class="btn-secondary checkout-back-link">Back to profile</a></p>
+      <h2 class="page-heading">Secure checkout</h2>
+      <p class="page-intro">Complete your pagenorma purchase below. Card payments are processed securely by Stripe.</p>
+      <p id="checkout-context" class="text-muted"></p>
+      <div id="checkout-mount" class="checkout-mount" aria-live="polite">
+        <p class="text-muted">Loading secure checkout…</p>
+      </div>
+      <p id="checkout-status" class="form-status" role="status"></p>
+      <p class="text-muted checkout-note">pagenorma never sees your card details. Your balance updates after Stripe confirms payment.</p>
     </div>
   </section>
 
@@ -1203,8 +1223,14 @@
         <span>; remaining: </span><span id="llm-estimated-remaining">-</span>
       </div>
     </div>
-    <div class="llm-status-warning">
+    <div id="llm-status-warning" class="llm-status-warning">
       Please do not close or turn off your browser while the analysis is running.
+    </div>
+
+    <div id="llm-status-server-actions" hidden>
+      <button type="button" id="llm-status-dismiss-job" class="btn-secondary" hidden>Dismiss job</button>
+      <button type="button" id="llm-status-close" class="btn-secondary">Close</button>
+      <button type="button" id="llm-status-cancel-job" class="btn-danger" hidden>Cancel analysis</button>
     </div>
 
     <div class="llm-download-action">
