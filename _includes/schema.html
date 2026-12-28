@@ -155,32 +155,17 @@
         {%- endif -%}
       ]
     }
+    {%- if is_home -%}
     ,{
-      "@type": ["SoftwareApplication", "Product"],
+      "@type": "Product",
       "@id": {{ software_id | jsonify }},
       "name": "pagenorma",
       "url": {{ site.url | append: "/" | jsonify }},
       "description": {{ site.description | strip_newlines | strip | jsonify }},
-      "applicationCategory": "BusinessApplication",
-      "applicationSubCategory": "Translation management software",
-      "operatingSystem": "Web",
-      "inLanguage": "en",
-      "isAccessibleForFree": true,
-      "slogan": "Know where you are on pace, pay, and prose.",
+      "category": "Translation management software",
       "image": {{ "/assets/images/mockup1.webp" | absolute_url | jsonify }},
-      "screenshot": {{ "/assets/images/mockup1.webp" | absolute_url | jsonify }},
-      "publisher": { "@id": {{ org_id | jsonify }} },
       "brand": { "@id": {{ org_id | jsonify }} },
-      "creator": { "@id": {{ person_id | jsonify }} },
-      "featureList": [
-        {%- for feat in site.data.features.features_list -%}
-        {{ feat.title | jsonify }}{% unless forloop.last %},{% endunless %}
-        {%- endfor -%}
-      ]{% if is_home %},
-      "offers": {
-        "@type": "OfferCatalog",
-        "name": "pagenorma plans",
-        "itemListElement": [
+      "offers": [
           {
             "@type": "Offer",
             "name": "pagenorma S",
@@ -198,7 +183,7 @@
             "price": "9",
             "priceCurrency": "EUR",
             "availability": "https://schema.org/InStock",
-            "url": {{ "/app/#profile" | absolute_url | jsonify }},
+            "url": {{ "/support/getting-started/plans-pagenorma-s-and-qs/" | absolute_url | jsonify }},
             "description": "One-time pack of 10 credits; 1 credit covers 100 analysis pages, 10 glossary pages or 500 thesaurus searches. Credits never expire. Base price: EUR 9 (launch reference price, fixed even if prices increase)."
           },
           {
@@ -208,7 +193,7 @@
             "price": "16",
             "priceCurrency": "EUR",
             "availability": "https://schema.org/InStock",
-            "url": {{ "/app/#profile" | absolute_url | jsonify }},
+            "url": {{ "/support/getting-started/plans-pagenorma-s-and-qs/" | absolute_url | jsonify }},
             "description": "One-time pack of 20 credits (save 11%); 1 credit covers 100 analysis pages, 10 glossary pages or 500 thesaurus searches. Credits never expire. Base price: EUR 16 (launch reference price, fixed even if prices increase)."
           },
           {
@@ -218,7 +203,7 @@
             "price": "49",
             "priceCurrency": "EUR",
             "availability": "https://schema.org/InStock",
-            "url": {{ "/app/#profile" | absolute_url | jsonify }},
+            "url": {{ "/support/getting-started/plans-pagenorma-s-and-qs/" | absolute_url | jsonify }},
             "description": "One-time pack of 100 credits (save 46%); 1 credit covers 100 analysis pages, 10 glossary pages or 500 thesaurus searches. Credits never expire. Base price: EUR 49 (launch reference price, fixed even if prices increase)."
           },
           {
@@ -256,8 +241,8 @@
             }
           }
         ]
-      }{% endif %}
     }
+    {%- endif -%}
     {%- if is_home -%}
     ,{
       "@type": "HowTo",
