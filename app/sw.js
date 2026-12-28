@@ -1,5 +1,5 @@
-// Bumped after adding the fixed launch base price below product prices.
-const CACHE_NAME = 'pagenorma-v86';
+// Bumped after tabbed purchase panel and QS fair-use default tab.
+const CACHE_NAME = 'pagenorma-v87';
 const  ASSETS_TO_CACHE = [
   './',
   './index.html',

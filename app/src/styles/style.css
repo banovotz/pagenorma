@@ -3151,18 +3151,78 @@ button.glossary-quality-badge:focus-visible {
   cursor: wait;
 }
 
-/* Kupnja: tokeni lijevo, QS pretplata desno. */
-.analysis-quota-buy-columns {
+.analysis-quota-pack--best-value {
+  border-color: var(--accent-color);
+  background: #eef8f8;
+  box-shadow: inset 0 0 0 1px var(--accent-color);
+}
+
+.analysis-quota-pack-badge {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--accent-color);
+  color: var(--card-bg);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.analysis-quota-pack:hover:not(:disabled) .analysis-quota-pack-badge {
+  background: var(--card-bg);
+  color: var(--accent-color-hover);
+}
+
+/* Kupnja: dva taba - pretplata i paketi kredita. */
+.analysis-quota-buy-panel {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  gap: 8px;
 }
 
-.analysis-quota-buy-columns-qs-active {
-  grid-template-columns: minmax(0, 1fr);
+.analysis-quota-buy-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-bottom: 1px solid #dfe8e6;
 }
 
-.analysis-quota-buy-column {
+.analysis-quota-buy-tab {
+  padding: 6px 12px;
+  border: 1px solid transparent;
+  border-bottom: 0;
+  border-radius: 6px 6px 0 0;
+  background: none;
+  color: #315455;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.analysis-quota-buy-tab[aria-selected="true"] {
+  border-color: #cbdcdb;
+  background: #fff;
+  color: #124f52;
+}
+
+.analysis-quota-buy-tab:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+.analysis-quota-buy-tabpanel {
+  padding-top: 4px;
+}
+
+.analysis-quota-buy-tabpanel[hidden],
+.analysis-quota-subscribed[hidden],
+.analysis-quota-subscription-offer[hidden],
+.analysis-quota-pack[hidden] {
+  display: none;
+}
+
+.analysis-quota-buy-column,
+.analysis-quota-subscribed {
   min-width: 0;
   padding: 10px 12px;
   border: 1px solid #dfe8e6;
@@ -3170,9 +3230,25 @@ button.glossary-quality-badge:focus-visible {
   background: #fff;
 }
 
-.analysis-quota-buy-column[hidden],
-.analysis-quota-pack[hidden] {
-  display: none;
+.analysis-quota-subscription-offer,
+.analysis-quota-subscribed {
+  display: grid;
+  gap: 8px;
+}
+
+.analysis-quota-subscribed {
+  border-color: #b9d7d7;
+  background: #f3fbfb;
+}
+
+.analysis-quota-subscribed p {
+  margin: 0;
+  color: #315455;
+  font-size: 0.85rem;
+}
+
+.analysis-quota-subscribed button {
+  justify-self: start;
 }
 
 .analysis-quota-buy-column-title {
@@ -3195,8 +3271,23 @@ button.glossary-quality-badge:focus-visible {
   line-height: 1.35;
 }
 
+.analysis-quota-qs-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: 8px;
+}
+
+.analysis-quota-qs-exhausted {
+  padding: 8px 10px;
+  border-left: 3px solid #d97706;
+  border-radius: 4px;
+  background: #fff8e8;
+}
+
 @media (max-width: 700px) {
-  .analysis-quota-buy-columns {
+  .analysis-quota-plans {
     grid-template-columns: 1fr;
   }
 }
@@ -5432,9 +5523,33 @@ button.glossary-quality-badge:focus-visible {
   color: var(--text-secondary);
 }
 
-:root[data-theme="dark"] .analysis-quota-buy-column {
+:root[data-theme="dark"] .analysis-quota-pack--best-value {
+  border-color: var(--accent-color);
+  background: var(--surface-inset);
+}
+
+:root[data-theme="dark"] .analysis-quota-buy-tabs {
+  border-bottom-color: var(--border-strong);
+}
+
+:root[data-theme="dark"] .analysis-quota-buy-tab {
+  color: var(--text-secondary);
+}
+
+:root[data-theme="dark"] .analysis-quota-buy-tab[aria-selected="true"] {
   border-color: var(--border-strong);
   background: var(--surface-muted);
+  color: var(--heading-color);
+}
+
+:root[data-theme="dark"] .analysis-quota-buy-column,
+:root[data-theme="dark"] .analysis-quota-subscribed {
+  border-color: var(--border-strong);
+  background: var(--surface-muted);
+}
+
+:root[data-theme="dark"] .analysis-quota-subscribed p {
+  color: var(--text-secondary);
 }
 
 :root[data-theme="dark"] .analysis-quota-buy-column-title {
@@ -5443,6 +5558,11 @@ button.glossary-quality-badge:focus-visible {
 
 :root[data-theme="dark"] .analysis-quota-plan-note {
   color: var(--text-secondary);
+}
+
+:root[data-theme="dark"] .analysis-quota-qs-exhausted {
+  background: #3a2f1d;
+  color: #f6dfb5;
 }
 
 /* --- Ikone i logotip ------------------------------------------------------- */
