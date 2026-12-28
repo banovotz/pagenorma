@@ -197,6 +197,8 @@
       question: Can I buy credits?
       answer: |
         Yes. Open **Buy** on the Dashboard allowance card or go to **Profile**, where you can buy credit packs securely through Stripe: **10 credits for €9**, **20 for €16** (save 11%) or **100 for €49** (save 46%). You can also subscribe to pagenorma QS there. Voucher codes still add free credits.
+
+        Base prices shown below prices are our fixed launch prices: EUR 9 (10 credits), EUR 16 (20 credits) and EUR 49 (100 credits), and EUR 9 / month or EUR 90 / year for QS. If prices rise in the future, base prices stay the same.
       links:
         - {title: "Credits explained", url: /support/usage/credits-explained/}
         - {title: "pagenorma S and pagenorma QS", url: /support/getting-started/plans-pagenorma-s-and-qs/}

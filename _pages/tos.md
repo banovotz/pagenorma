@@ -5,7 +5,7 @@ description: The terms that apply when you use pagenorma, covering accounts, sub
 permalink: /tos/
 parent_title: pagenorma
 parent_url: /
-last_modified_at: '2026-12-24'
+last_modified_at: '2026-12-28'
 related: [/faq/, /support/, /contact/]
 ---
 
@@ -39,6 +39,8 @@ To use certain features of the Service, you may be required to authenticate usin
 ## 3. Subscriptions, Credit Packs, and Payments
 
 pagenorma is free to start on **pagenorma S**, with a monthly AI allowance. You can extend your AI use by buying **credit packs** (10 credits for €9, 20 credits for €16, or 100 credits for €49) or by subscribing to **pagenorma QS** (€9 per month or €90 per year). Credits are added to your account after payment, never expire while your account exists, and are used only after your free monthly allowance. pagenorma QS includes AI analysis, glossary generation, and thesaurus use with fair-use limits: 1,200 analysis pages, 400 glossary pages, and 1,200 thesaurus lookups per rolling 30 days.
+
+Where shown on our website and in the app, **base prices** are our launch reference prices, displayed below current prices: Base price: EUR 9 (10 credits), Base price: EUR 16 (20 credits) and Base price: EUR 49 (100 credits); Base price: EUR 9 / month and Base price: EUR 90 / year (pagenorma QS). If we raise our prices in the future, base prices remain unchanged at these launch values. You are always charged the current price shown above the base price and confirmed at checkout.
 
 Payments are processed securely by **Stripe**. We do not store your payment card details. QS subscriptions renew automatically at the end of each billing period unless cancelled. You can cancel a subscription or update your payment method at any time from **Profile → Manage subscription**, which opens Stripe's billing portal. Cancellation takes effect at the end of the current paid period; your QS access continues until then.
 

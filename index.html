@@ -358,6 +358,11 @@ description: pagenorma is a browser-based workspace for literary translation man
           {% if plan.badge %}<p class="feature-badge">{{ plan.badge }}</p>{% endif %}
           <h3 class="access-plan-name">{{ plan.name }}</h3>
           <p class="access-plan-price">{{ plan.price }}</p>
+          {% if plan.base_prices %}
+            <div class="access-plan-base-prices">
+              {% for base_price in plan.base_prices %}<p>{{ base_price }}</p>{% endfor %}
+            </div>
+          {% endif %}
           <ul class="access-list">
             {% for point in plan.points %}
               <li>{{ point }}</li>

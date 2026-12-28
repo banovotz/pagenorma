@@ -16,6 +16,9 @@ plans:
 
   - name: "pagenorma QS"
     price: "€9 / month or €90 / year (save 17%)"
+    base_prices:
+      - "Base price: EUR 9 / month"
+      - "Base price: EUR 90 / year"
     points:
       - "AI analysis, glossary generation and thesaurus with fair-use limits: 1,200 analysis pages, 400 glossary pages and 1,200 thesaurus lookups per rolling 30 days"
       - "No Hugging Face token needed — AI runs through pagenorma's own connection"
@@ -24,4 +27,4 @@ plans:
     button_title: "Buy pagenorma QS"
     button_url: "/app/#profile"
 
-note: "Only the pages you choose to analyse are sent to the AI provider; credit packs and QS subscriptions are purchased securely through Stripe in the app."
+note: "Only the pages you choose to analyse are sent to the AI provider; credit packs and QS subscriptions are purchased securely through Stripe in the app. Base prices are our launch prices and stay fixed if prices increase."

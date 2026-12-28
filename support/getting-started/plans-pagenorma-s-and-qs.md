@@ -8,7 +8,7 @@ permalink: /support/getting-started/plans-pagenorma-s-and-qs/
 nav_order: 2
 tags: [plans, pagenorma S, pagenorma QS, allowance, credits, subscription]
 applies_to: [pagenorma S, pagenorma QS]
-last_modified_at: '2026-12-24'
+last_modified_at: '2026-12-28'
 related: [/support/usage/credits-explained/, /support/usage/monthly-allowance/, /support/connections/connect-hugging-face/]
 ---
 
@@ -18,16 +18,16 @@ pagenorma comes in two tiers. They share the same screens and project tools; wha
 
 | | **pagenorma S** | **pagenorma QS** |
 |---|---|---|
-| Price | Free | €9 / month or €90 / year (save 17%) |
+| Price | Free | €9 / month or €90 / year (save 17%)<br>Base price: EUR 9 / month<br>Base price: EUR 90 / year |
 | Project tracking, analytics, backups | Yes | Yes |
 | How AI is powered | Your own Hugging Face account or token | pagenorma's own AI connection |
 | Hugging Face connection needed | Yes | No |
 | Analysis pages | 5 free standard pages (1,800 chars with spaces) per month, then credits | 1,200 per rolling 30 days (fair-use limit) |
 | Glossary pages | 5 free standard pages (1,800 chars with spaces) per month, then credits | 400 per rolling 30 days (fair-use limit) |
 | Thesaurus searches | 100 free per month, then credits | 1,200 lookups per rolling 30 days (fair-use limit) |
-| Extra usage | Buy credit packs: 10 for €9, 20 for €16 (save 11%), 100 for €49 (save 46%) | Included in the subscription, up to the fair-use limits above |
+| Extra usage | Buy credit packs:<br>10 credits for €9<br>Base price: EUR 9<br>20 credits for €16 (save 11%)<br>Base price: EUR 16<br>100 credits for €49 (save 46%)<br>Base price: EUR 49 | Included in the subscription, up to the fair-use limits above |
 
-Fair-use limits on QS are measured on a rolling 30-day window. There are no separate overage charges. See the [Terms of Service]({{ '/tos/' | relative_url }}) for billing and refund terms.
+Fair-use limits on QS are measured on a rolling 30-day window. There are no separate overage charges. Base prices are our launch reference prices; they stay fixed if prices increase, and you are always charged the current price shown above the base price. See the [Terms of Service]({{ '/tos/' | relative_url }}) for billing and refund terms.
 
 ## How to tell which plan you are on
 

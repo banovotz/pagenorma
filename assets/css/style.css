@@ -1265,6 +1265,17 @@ body {
   font-weight: 700;
 }
 
+.access-plan-base-prices {
+  margin: -0.6rem 0 1rem;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+.access-plan-base-prices p {
+  margin: 0;
+}
+
 .access-list {
   list-style: none;
 }

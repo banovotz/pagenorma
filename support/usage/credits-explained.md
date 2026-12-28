@@ -8,7 +8,7 @@ permalink: /support/usage/credits-explained/
 nav_order: 2
 tags: [credits, balance, pricing, allowance, purchase]
 applies_to: [pagenorma S]
-last_modified_at: '2026-12-24'
+last_modified_at: '2026-12-28'
 related: [/support/usage/monthly-allowance/, /support/usage/redeem-a-voucher/, /support/usage/when-you-reach-your-limit/]
 ---
 
@@ -42,11 +42,21 @@ On the Dashboard allowance card and on your [profile page]({% link support/accou
 ## Getting credits
 
 - **Buying** — click **Buy** on the Dashboard allowance card, or open **Profile → Credits and pagenorma QS**. Purchases are handled securely by Stripe:
-  - **10 credits for €9**
-  - **20 credits for €16** (save 11%)
-  - **100 credits for €49** (save 46%)
+  - **10 credits for €9**  
+    Base price: EUR 9
+  - **20 credits for €16** (save 11%)  
+    Base price: EUR 16
+  - **100 credits for €49** (save 46%)  
+    Base price: EUR 49
 
-  The same panel also lets you subscribe to pagenorma QS (€9/month or €90/year, save 17%). See [pagenorma S and pagenorma QS]({% link support/getting-started/plans-pagenorma-s-and-qs.md %}) and the [Terms of Service]({{ '/tos/' | relative_url }}) for refund terms.
+  The same panel also lets you subscribe to pagenorma QS:
+
+  - **€9 / month**  
+    Base price: EUR 9 / month
+  - **€90 / year** (save 17%)  
+    Base price: EUR 90 / year
+
+  Base prices are our launch prices and stay fixed if prices increase. See [pagenorma S and pagenorma QS]({% link support/getting-started/plans-pagenorma-s-and-qs.md %}) and the [Terms of Service]({{ '/tos/' | relative_url }}) for refund terms.
 - **Vouchers** — redeem a code. See [Redeem a voucher]({% link support/usage/redeem-a-voucher.md %}).
 
 pagenorma QS does not use credits; AI features are included up to its fair-use limits.
