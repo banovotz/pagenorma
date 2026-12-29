@@ -775,9 +775,18 @@ body {
 
 .hero-float-progress span {
   display: block;
+  width: 68%;
   height: 100%;
   border-radius: inherit;
   background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+}
+
+/* When JS effects are active, parallax.js drives the fill from ~8% to 100%
+   as the hero scrolls out of view (transform-only, no layout reads). */
+.js-effects .hero-float-progress span {
+  width: 100%;
+  transform-origin: left center;
+  transform: scaleX(0.08);
 }
 
 .hero-float-note {
