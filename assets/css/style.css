@@ -1180,7 +1180,7 @@ body {
   height: 2rem;
   margin-bottom: 1rem;
   border-radius: 50%;
-  background: var(--color-primary);
+  background: var(--color-cta);
   color: #ffffff;
   font-weight: 700;
 }
